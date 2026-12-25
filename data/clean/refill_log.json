@@ -1,0 +1,20 @@
+{
+  "started": "2026-12-24 08:36:21",
+  "kymco_nl_raw": 57,
+  "permobil_uk_raw": 71,
+  "noise_dropped": 13,
+  "existing_domains": 238,
+  "after_dedupe": 4,
+  "after_domain_uniq": 4,
+  "queue_file": "",
+  "queued_total": 0,
+  "queued_by_action": {},
+  "queued_by_country": {},
+  "queued_by_source": {},
+  "skipped_unverifiable": 4,
+  "skipped_by_status": {
+    "user_unknown": 1,
+    "no_email": 2,
+    "unverified": 1
+  }
+}

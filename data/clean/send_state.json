@@ -1,0 +1,701 @@
+{
+ "sent": {
+  "TEST": {
+   "email": "check-auth@verifier.port25.com",
+   "at": "2026-12-08T20:45:34"
+  },
+  "G001": {
+   "email": "psimmonds@healthandcare.co.uk",
+   "at": "2026-12-04T08:03:46"
+  },
+  "G002": {
+   "email": "info@1ststepmobility.com",
+   "at": "2026-12-04T08:05:15"
+  },
+  "G003": {
+   "email": "enquiries@obrienmobility.co.uk",
+   "at": "2026-12-04T08:06:45"
+  },
+  "G004": {
+   "email": "info@rightchoicemobility.com",
+   "at": "2026-12-04T08:07:57"
+  },
+  "G005": {
+   "email": "info@adaptlife.co.uk",
+   "at": "2026-12-04T08:09:10"
+  },
+  "G006": {
+   "email": "aamobility@btconnect.com",
+   "at": "2026-12-04T08:10:38"
+  },
+  "G007": {
+   "email": "info@wheelfreedom.com",
+   "at": "2026-12-04T08:12:04"
+  },
+  "G008": {
+   "email": "info@easymobility.co.uk",
+   "at": "2026-12-04T08:13:11"
+  },
+  "G009": {
+   "email": "sales@epc-wheelchairs.co.uk",
+   "at": "2026-12-04T08:14:38"
+  },
+  "G010": {
+   "email": "sales@mobilityforyou.co.uk",
+   "at": "2026-12-04T08:15:30"
+  },
+  "G011": {
+   "email": "info@lifestyleandmobility.co.uk",
+   "at": "2026-12-04T08:16:44"
+  },
+  "G012": {
+   "email": "sales@provida-uk.com",
+   "at": "2026-12-04T08:17:59"
+  },
+  "G013": {
+   "email": "hayley@remtec-uk.com",
+   "at": "2026-12-04T08:19:18"
+  },
+  "G014": {
+   "email": "sales@bettermobility.co.uk",
+   "at": "2026-12-04T08:20:41"
+  },
+  "G015": {
+   "email": "enquiries@meadowmobility.co.uk",
+   "at": "2026-12-04T17:30:01"
+  },
+  "G016": {
+   "email": "enquiries@kentmobility.co.uk",
+   "at": "2026-12-04T17:31:03"
+  },
+  "G017": {
+   "email": "lfloyd@euromedical.co.uk",
+   "at": "2026-12-04T17:32:00"
+  },
+  "G018": {
+   "email": "maplemobility@btconnect.com",
+   "at": "2026-12-04T17:33:17"
+  },
+  "G019": {
+   "email": "sales@easymobilityea.co.uk",
+   "at": "2026-12-04T17:34:26"
+  },
+  "G020": {
+   "email": "sales@clinicaresupplies.com",
+   "at": "2026-12-04T17:35:40"
+  },
+  "G021": {
+   "email": "totalmobility@tiscali.co.uk",
+   "at": "2026-12-04T17:37:05"
+  },
+  "G022": {
+   "email": "sales@able-aid.com",
+   "at": "2026-12-04T17:38:16"
+  },
+  "G023": {
+   "email": "info@countrylifestyles.co.uk",
+   "at": "2026-12-04T17:39:07"
+  },
+  "G024": {
+   "email": "sun.mobility@fsmail.net",
+   "at": "2026-12-04T17:40:37"
+  },
+  "G025": {
+   "email": "customer.service@gerald-simonds.co.uk",
+   "at": "2026-12-04T17:42:08"
+  },
+  "G026": {
+   "email": "info@redlandhealthcare.co.uk",
+   "at": "2026-12-04T17:43:07"
+  },
+  "G027": {
+   "email": "info@ability-plus.co.uk",
+   "at": "2026-12-04T17:44:17"
+  },
+  "G028": {
+   "email": "info@thewheelchairots.co.uk",
+   "at": "2026-12-04T17:45:13"
+  },
+  "G029": {
+   "email": "ryan@grxlife.com",
+   "at": "2026-12-04T17:46:03"
+  },
+  "G030": {
+   "email": "cammobility@btconnect.com",
+   "at": "2026-12-07T17:30:03"
+  },
+  "G031": {
+   "email": "info@southernmobilityservices.co.uk",
+   "at": "2026-12-07T17:31:13"
+  },
+  "G032": {
+   "email": "sales@w-p.co.uk",
+   "at": "2026-12-07T17:32:34"
+  },
+  "G033": {
+   "email": "admin@truemobility.co.uk",
+   "at": "2026-12-07T17:33:53"
+  },
+  "G034": {
+   "email": "jkingston@live.co.uk",
+   "at": "2026-12-07T17:34:58"
+  },
+  "G035": {
+   "email": "beemobile@lineone.net",
+   "at": "2026-12-07T17:36:28"
+  },
+  "G036": {
+   "email": "sales@qualcaremedical.co.uk",
+   "at": "2026-12-07T17:37:55"
+  },
+  "G037": {
+   "email": "info@shiremobility.co.uk",
+   "at": "2026-12-07T17:38:58"
+  },
+  "G038": {
+   "email": "info@mobilityandcomfort.co.uk",
+   "at": "2026-12-07T17:40:18"
+  },
+  "G039": {
+   "email": "jon@draftwheelchairs.co.uk",
+   "at": "2026-12-07T17:41:30"
+  },
+  "G040": {
+   "email": "john.davey@onerehab.co.uk",
+   "at": "2026-12-07T17:42:21"
+  },
+  "G041": {
+   "email": "info@cavendishhealthcare.co.uk",
+   "at": "2026-12-07T17:43:29"
+  },
+  "G042": {
+   "email": "sales@winchestermobility.co.uk",
+   "at": "2026-12-07T17:44:48"
+  },
+  "G043": {
+   "email": "info@recare.co.uk",
+   "at": "2026-12-07T17:45:59"
+  },
+  "G044": {
+   "email": "lynn@bartrams.net",
+   "at": "2026-12-07T17:47:07"
+  },
+  "G045": {
+   "email": "tmsmobility@btconnect.com",
+   "at": "2026-12-07T17:48:33"
+  },
+  "G046": {
+   "email": "info@cinqueportsmobility.com",
+   "at": "2026-12-07T17:49:42"
+  },
+  "G047": {
+   "email": "lewismobility@gmail.com",
+   "at": "2026-12-07T17:50:28"
+  },
+  "G048": {
+   "email": "folkestone@shmobility.co.uk",
+   "at": "2026-12-07T17:51:48"
+  },
+  "G049": {
+   "email": "info@solentmobility.co.uk",
+   "at": "2026-12-07T17:53:08"
+  },
+  "G050": {
+   "email": "wiltshiremobility@mail.com",
+   "at": "2026-12-07T17:54:36"
+  },
+  "G051": {
+   "email": "info@cpm2009.co.uk",
+   "at": "2026-12-07T17:55:58"
+  },
+  "G052": {
+   "email": "info@cotswoldmobility.co.uk",
+   "at": "2026-12-07T17:56:44"
+  },
+  "G053": {
+   "email": "info@ortomotion.com",
+   "at": "2026-12-07T17:57:59"
+  },
+  "G054": {
+   "email": "steve@brecklandhygiene.com",
+   "at": "2026-12-07T17:58:48"
+  },
+  "G055": {
+   "email": "jason@mobaids.co.uk",
+   "at": "2026-12-07T18:00:18"
+  },
+  "G056": {
+   "email": "info@islandmobility.co.uk",
+   "at": "2026-12-07T18:01:46"
+  },
+  "G057": {
+   "email": "janice@a6mobility.co.uk",
+   "at": "2026-12-07T18:03:04"
+  },
+  "G058": {
+   "email": "marketharbrough@mobilityyourway.co.uk",
+   "at": "2026-12-07T18:03:50"
+  },
+  "G059": {
+   "email": "dean.greenwood@shelden-healthcare.co.uk",
+   "at": "2026-12-07T18:05:18"
+  },
+  "G060": {
+   "email": "info@inspiremobility.co.uk",
+   "at": "2026-12-08T17:30:04"
+  },
+  "G061": {
+   "email": "sales@assuredmobilityltd.co.uk",
+   "at": "2026-12-08T17:31:11"
+  },
+  "G062": {
+   "email": "andy.brown@medequip-uk.com",
+   "at": "2026-12-08T17:32:32"
+  },
+  "G063": {
+   "email": "info@wenmanhealthcare.co.uk",
+   "at": "2026-12-08T17:33:41"
+  },
+  "G064": {
+   "email": "customercare@careoutlet.co.uk",
+   "at": "2026-12-08T17:34:51"
+  },
+  "G065": {
+   "email": "poundbury@active-mobility.co.uk",
+   "at": "2026-12-08T17:36:15"
+  },
+  "G066": {
+   "email": "rich@oakhammobility.co.uk",
+   "at": "2026-12-08T17:37:40"
+  },
+  "G067": {
+   "email": "sales@optimummobility.co.uk",
+   "at": "2026-12-08T17:39:07"
+  },
+  "G068": {
+   "email": "mobilityservicesmids@blueyonder.co.uk",
+   "at": "2026-12-08T17:40:04"
+  },
+  "G069": {
+   "email": "info@multicare.co.uk",
+   "at": "2026-12-08T17:41:14"
+  },
+  "G070": {
+   "email": "sales@midlandmobility.co.uk",
+   "at": "2026-12-08T17:42:19"
+  },
+  "G071": {
+   "email": "elizabeth.usher@my-indy.co.uk",
+   "at": "2026-12-08T17:43:26"
+  },
+  "G072": {
+   "email": "sales@sethandsons.freeserve.co.uk",
+   "at": "2026-12-08T17:44:27"
+  },
+  "G073": {
+   "email": "info@dcmglos.co.uk",
+   "at": "2026-12-08T17:45:43"
+  },
+  "G074": {
+   "email": "mail@burtonpremiermobility.com",
+   "at": "2026-12-08T17:46:36"
+  },
+  "G075": {
+   "email": "caroline.desjardines@blatchford.co.uk",
+   "at": "2026-12-08T17:47:56"
+  },
+  "G076": {
+   "email": "sarah.burt01@btinternet.com",
+   "at": "2026-12-08T17:48:59"
+  },
+  "G077": {
+   "email": "jeremy@dorsetnursing.co.uk",
+   "at": "2026-12-08T17:50:04"
+  },
+  "G078": {
+   "email": "sally@nopacmidlands.co.uk",
+   "at": "2026-12-08T17:51:07"
+  },
+  "G079": {
+   "email": "contact-jersey@mercurydistribution.com",
+   "at": "2026-12-08T17:52:07"
+  },
+  "G080": {
+   "email": "simon@consolor.co.uk",
+   "at": "2026-12-08T17:52:53"
+  },
+  "G081": {
+   "email": "sales@premiere-healthcare.co.uk",
+   "at": "2026-12-08T17:54:23"
+  },
+  "G082": {
+   "email": "charlie@abcmobility.co.uk",
+   "at": "2026-12-08T17:55:10"
+  },
+  "G083": {
+   "email": "rapidmobilitypoole@gmail.com",
+   "at": "2026-12-08T17:56:19"
+  },
+  "G084": {
+   "email": "info@adaptiv-sports.co.uk",
+   "at": "2026-12-08T17:57:39"
+  },
+  "G085": {
+   "email": "ideasinaction@msn.com",
+   "at": "2026-12-08T17:58:34"
+  },
+  "G086": {
+   "email": "enquiries@ammobility.co.uk",
+   "at": "2026-12-08T18:00:04"
+  },
+  "G087": {
+   "email": "sales@bromakin.co.uk",
+   "at": "2026-12-08T18:01:22"
+  },
+  "G088": {
+   "email": "protechmobility@hotmail.co.uk",
+   "at": "2026-12-08T18:02:13"
+  },
+  "G089": {
+   "email": "sales@irm-bristol.co.uk",
+   "at": "2026-12-08T18:02:59"
+  },
+  "G090": {
+   "email": "info@pearcebrosmobility.co.uk",
+   "at": "2026-12-09T17:30:03"
+  },
+  "G094": {
+   "email": "info@elitemobility.co.uk",
+   "at": "2026-12-09T17:30:51"
+  },
+  "G096": {
+   "email": "jane@beactivemobility.co.uk",
+   "at": "2026-12-09T17:32:09"
+  },
+  "G109": {
+   "email": "enquiries@seacroftmobility.com",
+   "at": "2026-12-09T17:33:12"
+  },
+  "G110": {
+   "email": "chris.pearson@disableaids.com",
+   "at": "2026-12-09T17:34:05"
+  },
+  "G112": {
+   "email": "web@midshiresgroup.co.uk",
+   "at": "2026-12-09T17:35:06"
+  },
+  "G113": {
+   "email": "info@wilmottmobility.co.uk",
+   "at": "2026-12-09T17:35:56"
+  },
+  "G114": {
+   "email": "enquiries@tpg-disableaids.co.uk",
+   "at": "2026-12-09T17:36:50"
+  },
+  "G117": {
+   "email": "wmo.tilburg@medipoint.nl",
+   "at": "2026-12-09T17:37:48"
+  },
+  "G120": {
+   "email": "info@wooncare.nl",
+   "at": "2026-12-09T17:39:09"
+  },
+  "G123": {
+   "email": "hallo@meneerkooi.nl",
+   "at": "2026-12-09T17:40:40"
+  },
+  "G125": {
+   "email": "info@doove.nl",
+   "at": "2026-12-09T17:41:47"
+  },
+  "G130": {
+   "email": "info@mhg.nl",
+   "at": "2026-12-09T17:43:11"
+  },
+  "G134": {
+   "email": "info@health2work.nl",
+   "at": "2026-12-09T17:44:30"
+  },
+  "G135": {
+   "email": "info@mobiliteitopmaat.com",
+   "at": "2026-12-09T17:45:48"
+  },
+  "G142": {
+   "email": "info@vandermarkzorghulpmiddelen.nl",
+   "at": "2026-12-09T17:47:00"
+  },
+  "G143": {
+   "email": "webshop@welzorg.nl",
+   "at": "2026-12-09T17:47:48"
+  },
+  "G144": {
+   "email": "info@diepeveenrevalidatie.nl",
+   "at": "2026-12-09T17:48:36"
+  },
+  "G146": {
+   "email": "info@comfortenwelzijn.nl",
+   "at": "2026-12-09T17:49:27"
+  },
+  "G150": {
+   "email": "info@scootme.nl",
+   "at": "2026-12-09T17:50:56"
+  },
+  "G151": {
+   "email": "info@roll-on.nl",
+   "at": "2026-12-09T17:52:13"
+  },
+  "G152": {
+   "email": "info@timmersmedicare.nl",
+   "at": "2026-12-09T17:53:29"
+  },
+  "G153": {
+   "email": "info@scootpallet.nl",
+   "at": "2026-12-09T17:54:18"
+  },
+  "G157": {
+   "email": "info@zorgwinkeldebus.nl",
+   "at": "2026-12-09T17:55:40"
+  },
+  "G159": {
+   "email": "info@medimpex.nl",
+   "at": "2026-12-09T17:57:02"
+  },
+  "G161": {
+   "email": "info@exello.nl",
+   "at": "2026-12-09T17:57:50"
+  },
+  "G166": {
+   "email": "info@zorgplazanoord.nl",
+   "at": "2026-12-09T17:58:57"
+  },
+  "G170": {
+   "email": "helpdesk@rsr.nl",
+   "at": "2026-12-09T18:00:13"
+  },
+  "G172": {
+   "email": "freriks.info@gmail.com",
+   "at": "2026-12-09T18:01:38"
+  },
+  "G177": {
+   "email": "info@scootmobielaanhuis.nl",
+   "at": "2026-12-09T18:02:54"
+  },
+  "G178": {
+   "email": "info@uwzorgshop.nl",
+   "at": "2026-12-10T17:30:03"
+  },
+  "G184": {
+   "email": "info@eversmedica.nl",
+   "at": "2026-12-10T17:31:33"
+  },
+  "G187": {
+   "email": "info@tmp-medical.com",
+   "at": "2026-12-10T17:32:25"
+  },
+  "G190": {
+   "email": "info@concordiakeukenenbad.nl",
+   "at": "2026-12-10T17:33:51"
+  },
+  "G191": {
+   "email": "info@technischburohoving.nl",
+   "at": "2026-12-10T17:34:38"
+  },
+  "G097": {
+   "email": "sales@hcsuk.co.uk",
+   "at": "2026-12-24T17:30:16",
+   "mid": "<179810461617.3088.8554591514924737956@unqcare.com>",
+   "kind": "primary"
+  },
+  "G225": {
+   "email": "hello@activemob.co.uk",
+   "at": "2026-12-24T17:31:04",
+   "mid": "<179810466390.3088.17932158770605427829@unqcare.com>",
+   "kind": "primary"
+  },
+  "G227": {
+   "email": "sales@albionmobility.co.uk",
+   "at": "2026-12-24T17:32:42",
+   "mid": "<179810475620.3088.14466650060601782684@unqcare.com>",
+   "kind": "primary"
+  },
+  "G233": {
+   "email": "customerservice@completecareshop.co.uk",
+   "at": "2026-12-24T17:34:01",
+   "mid": "<179810484102.3088.4729115409417108587@unqcare.com>",
+   "kind": "primary"
+  },
+  "G236": {
+   "email": "customercare@nemobility.co.uk",
+   "at": "2026-12-24T17:35:05",
+   "mid": "<179810490286.3088.13020753863198125683@unqcare.com>",
+   "kind": "primary"
+  },
+  "G240": {
+   "email": "enquiries@independencemobility.co.uk",
+   "at": "2026-12-24T17:36:01",
+   "mid": "<179810495838.3088.4922828659631102771@unqcare.com>",
+   "kind": "primary"
+  },
+  "G242": {
+   "email": "sales@mooringsmediquip.com",
+   "at": "2026-12-24T17:36:57",
+   "mid": "<179810501730.3088.565479526851116660@unqcare.com>",
+   "kind": "primary"
+  },
+  "G244": {
+   "email": "emma@taylormadewheelchairs.co.uk",
+   "at": "2026-12-24T17:38:11",
+   "mid": "<179810508806.3088.1929867326392168563@unqcare.com>",
+   "kind": "primary"
+  },
+  "G247": {
+   "email": "health@hickleys.com",
+   "at": "2026-12-24T17:39:34",
+   "mid": "<179810517150.3088.15104075155164992855@unqcare.com>",
+   "kind": "primary"
+  },
+  "G248": {
+   "email": "sales@newlynhealthcare.co.uk",
+   "at": "2026-12-24T17:40:51",
+   "mid": "<179810524896.3088.5693725646951612720@unqcare.com>",
+   "kind": "primary"
+  },
+  "G241": {
+   "email": "jp@maxwheelchairs.com",
+   "at": "2026-12-24T17:41:53",
+   "mid": "<179810531045.3088.588087151455711005@unqcare.com>",
+   "kind": "primary"
+  },
+  "G119": {
+   "email": "info@weerheim.org",
+   "at": "2026-12-24T17:43:10",
+   "mid": "<179810538817.3088.519757381740906552@unqcare.com>",
+   "kind": "primary"
+  },
+  "G127": {
+   "email": "info@pomrevalidatietechniek.nl",
+   "at": "2026-12-24T17:44:27",
+   "mid": "<179810546774.3088.15287430287157415754@unqcare.com>",
+   "kind": "primary"
+  },
+  "G133": {
+   "email": "info@mobiliteitencomfort.nl",
+   "at": "2026-12-24T17:45:38",
+   "mid": "<179810553797.3088.5537185310375725001@unqcare.com>",
+   "kind": "primary"
+  },
+  "G148": {
+   "email": "info@duurzaammobiel.info",
+   "at": "2026-12-24T17:46:38",
+   "mid": "<179810559821.3088.1517427840719734010@unqcare.com>",
+   "kind": "primary"
+  },
+  "G149": {
+   "email": "dave@mobiliteitensport.nl",
+   "at": "2026-12-24T17:47:29",
+   "mid": "<179810564941.3088.9326107305084027794@unqcare.com>",
+   "kind": "primary"
+  },
+  "G156": {
+   "email": "info@techzorg.nl",
+   "at": "2026-12-24T17:48:34",
+   "mid": "<179810571461.3088.1158234743625253271@unqcare.com>",
+   "kind": "primary"
+  },
+  "G163": {
+   "email": "info@scootmobielservicenijverdal.nl",
+   "at": "2026-12-24T17:49:41",
+   "mid": "<179810578082.3088.12482742635243737147@unqcare.com>",
+   "kind": "primary"
+  },
+  "G193": {
+   "email": "info-ob@dab-service.nl",
+   "at": "2026-12-24T17:50:52",
+   "mid": "<179810585204.3088.295834141450479619@unqcare.com>",
+   "kind": "primary"
+  },
+  "G197": {
+   "email": "info@terheerdt.nl",
+   "at": "2026-12-24T17:52:03",
+   "mid": "<179810592344.3088.17378216737951874976@unqcare.com>",
+   "kind": "primary"
+  },
+  "G198": {
+   "email": "postmaster@winkelmolen-geenen.nl",
+   "at": "2026-12-24T17:52:55",
+   "mid": "<179810597567.3088.1877724559515588333@unqcare.com>",
+   "kind": "primary"
+  },
+  "G200": {
+   "email": "info@sunder-bromfietsen.nl",
+   "at": "2026-12-24T17:54:14",
+   "mid": "<179810605389.3088.11925046006222052521@unqcare.com>",
+   "kind": "primary"
+  },
+  "G202": {
+   "email": "mark@hoekstra-wheels.nl",
+   "at": "2026-12-24T17:55:19",
+   "mid": "<179810611911.3088.15989511402744797131@unqcare.com>",
+   "kind": "primary"
+  },
+  "G206": {
+   "email": "info@vinkmobiliteit.nl",
+   "at": "2026-12-24T17:56:21",
+   "mid": "<179810618131.3088.6998056816144940896@unqcare.com>",
+   "kind": "primary"
+  },
+  "G207": {
+   "email": "info@scootmobielwinkelharen.nl",
+   "at": "2026-12-24T17:57:09",
+   "mid": "<179810622966.3088.2394875665049163741@unqcare.com>",
+   "kind": "primary"
+  },
+  "G209": {
+   "email": "info@scootmobielenbrabant.nl",
+   "at": "2026-12-24T17:57:59",
+   "mid": "<179810627886.3088.4635177649372015984@unqcare.com>",
+   "kind": "primary"
+  },
+  "G212": {
+   "email": "info@bentautos.nl",
+   "at": "2026-12-24T17:59:00",
+   "mid": "<179810634006.3088.15724727682064872910@unqcare.com>",
+   "kind": "primary"
+  },
+  "G213": {
+   "email": "info@scootmobielactief.nl",
+   "at": "2026-12-24T18:00:18",
+   "mid": "<179810641874.3088.12106743106807698620@unqcare.com>",
+   "kind": "primary"
+  },
+  "G215": {
+   "email": "info@steenbergenmobiel.nl",
+   "at": "2026-12-24T18:01:04",
+   "mid": "<179810646398.3088.3659976835074522709@unqcare.com>",
+   "kind": "primary"
+  },
+  "G216": {
+   "email": "info@comforthulp.nl",
+   "at": "2026-12-24T18:01:56",
+   "mid": "<179810651378.3088.8239011905737677009@unqcare.com>",
+   "kind": "primary"
+  }
+ },
+ "failed": {},
+ "days": {
+  "2026-12-04": 30,
+  "2026-12-07": 30,
+  "2026-12-08": 33,
+  "2026-12-09": 30,
+  "2026-12-10": 5,
+  "2026-12-24": 30
+ },
+ "buckets": {
+  "2026-12-24": {
+   "primary": 30,
+   "followup": 0,
+   "risky": 0
+  }
+ },
+ "followups": {}
+}

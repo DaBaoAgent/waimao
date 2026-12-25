@@ -1,0 +1,140 @@
+# ICP 与国别策略配置（P0 草案，待用存量客户校准）
+# 用法：workers/scorer.py 读取本文件生成 icp_score；Compliance Agent 读取 countries 段做发送前闸门
+
+version: 1
+updated: 2026-12-03
+
+brands:
+  - key: luhong
+    name: 陆鸿 IP
+    role: trust_asset          # 所有外发内容的第一句素材来源，不单独做产品获客
+  - key: xinzhi
+    name: 新芝动力 车头
+    role: spearhead            # 单价低、决策链短，先切改装/适配渠道
+    products: [wheelchair_power_addon, front_attachment]
+  - key: fuhong
+    name: 福宏
+    role: main_supply          # 整柜、OEM/ODM、机构招标
+    products: [power_wheelchair, mobility_scooter, patient_lift, electric_nursing_bed]
+  - key: jiakangshun
+    name: 佳康顺
+    role: brand_carrier        # 独立站 / 亚马逊 / eBay 的品牌载体
+
+# ---------- 客群 ----------
+segments:
+  dealer:
+    label: 专业康复器材零售/经销商
+    weight: 1.0
+    signals: [门店数, 代理品牌, 是否做线上, 是否做租赁]
+    entry_point: 要目录 / 要一件样品
+  oem:
+    label: 电动轮椅/代步车品牌商（OEM/ODM）
+    weight: 0.9
+    signals: [自有品牌, 年采购量, 工厂审核要求]
+    entry_point: 寄样品 + 报价 + 产能与认证包
+  clinic:
+    label: 康复诊所与 OT/PT 评估师
+    weight: 0.7
+    signals: [是否做座位与摆位评估, 是否指定品牌]
+    entry_point: 临床资料 + 试驾/试用
+  care:
+    label: 养老/护理机构
+    weight: 0.6
+    signals: [床位数, 采购模式（买/租）]
+    entry_point: 批量报价 + 维护响应
+  ecom:
+    label: 线上卖家
+    weight: 0.6
+    signals: [店铺规模, 是否做自有品牌, 退货率]
+    entry_point: 一件代发 + 图片素材包
+  adapter:
+    label: 无障碍改装商
+    weight: 0.8
+    signals: [是否做 power add-on 适配]
+    entry_point: 适配兼容表 + 安装视频
+
+# ---------- 国别规则（Compliance Agent 硬闸门） ----------
+countries:
+  GB:
+    priority: P0
+    language: en
+    cold_email: allowed            # PECR 允许 B2B opt-out
+    basis: legitimate_interest
+    channels: [email, linkedin_manual, trade_show, association]
+  NL: {priority: P0, language: nl, cold_email: allowed, basis: legitimate_interest}
+  BE: {priority: P0, language: nl, cold_email: allowed, basis: legitimate_interest}
+  SE: {priority: P0, language: en, cold_email: allowed, basis: legitimate_interest}
+  DK: {priority: P0, language: en, cold_email: allowed, basis: legitimate_interest}
+  FR:
+    priority: P1
+    language: fr
+    cold_email: conditional        # 内容须与对方职业相关；优先 info@/contact@ 法人通用地址
+    basis: legitimate_interest
+    constraint: subject_must_match_professional_role
+  US:
+    priority: P1
+    language: en
+    cold_email: allowed            # CAN-SPAM：真实标题、物理地址、可用退订、10 个工作日执行
+    basis: opt_out
+    requirement: physical_address_and_unsubscribe
+  CA:
+    priority: P1
+    language: en
+    cold_email: implied_only       # CASL：仅公开商务邮箱 + 内容相关
+    basis: implied_consent
+  DE:
+    priority: P2
+    language: de
+    cold_email: forbidden          # UWG §7 需事先明示同意，B2B 亦然
+    basis: none
+    channels: [inbound_seo, trade_show, association_directory, phone_cautious]
+    note: 需核查产品是否已列入 Hilfsmittelverzeichnis（德国医保辅具目录）
+  IT: {priority: P2, language: it, cold_email: allowed, basis: legitimate_interest}
+  ES: {priority: P2, language: es, cold_email: allowed, basis: legitimate_interest}
+  AU: {priority: P3, language: en, cold_email: implied_only, basis: implied_consent}
+  JP: {priority: P3, language: ja, cold_email: forbidden, basis: none, channels: [agent, inbound_seo]}
+
+# ---------- 打分 ----------
+scoring:
+  weights:
+    category_match: 0.40
+    channel_type: 0.25
+    size: 0.15
+    cert_requirement: 0.10
+    signal_strength: 0.10
+  thresholds:
+    reachable: 70        # >= 进可触达
+    watch: 50            # 50-69 待观察
+  exclude:
+    - competitors
+    - existing_customers      # 走复购/交叉销售流程，不进冷名单
+    - big_brand_hq            # 如 Sunrise/Permobil 总部，只做 OEM 专项，不混入常规序列
+    - opted_out
+
+# ---------- 邮箱优先级 ----------
+email_policy:
+  preferred_types: [corp_named, corp_generic]   # sales@ / info@ 优先；个人地址在德国/法国直接排除
+  forbidden_types: [personal]                   # 除非对方主动提供
+  verification: required_before_send
+
+# ---------- 序列（英国示例） ----------
+sequences:
+  gb_dealer_v1:
+    channel: email
+    steps:
+      - {day: 0,  hook: luhong_story, proof: one_product_fact, ask: catalog}
+      - {day: 3,  hook: cert_or_case,  ask: sample}
+      - {day: 7,  channel: linkedin, note: no_pitch_comment}
+      - {day: 12, hook: soft_close,   ask: exit_option}
+      - {day: 30, hook: trade_show_or_new_model}
+
+# ---------- 禁词（文案生成与合规审核共用） ----------
+banned_claims:
+  - cure
+  - treat
+  - heal
+  - best
+  - No.1
+  - FDA approved          # 除非确有对应 510(k) 且措辞准确
+  - 100% safe
+  - CE certified          # 除非持有有效 Declaration of Conformity

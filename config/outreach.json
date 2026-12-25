@@ -1,0 +1,66 @@
+{
+  "channel": {
+    "locked": true,
+    "locked_at": "2026-12-08",
+    "provider": "chinaemail (Coremail)",
+    "sending_domain": "unqcare.com",
+    "sending_ip": "119.8.58.137",
+    "auth_verified": "SPF pass / iprev pass / DKIM pass（Port25 验证服务实测）",
+    "previous": "1361098634@qq.com（QQ 免费邮箱，2026-12-04 至 12-08 使用，已停用）",
+    "note": "发信通道固定为企业域。换域时必须同时改 sender.email、smtp、imap、凭据文件路径；Message-ID 已跟随发件域自动生成"
+  },
+  "sender": {
+    "name_en": "XiangGo Cheng",
+    "name_cn": "程翔",
+    "title_en": "General Manager",
+    "company_en": "Jiakangshun",
+    "company_cn": "佳康顺",
+    "email": "xiang.chen@unqcare.com",
+    "website": "https://www.unqcare.com",
+    "phone": ""
+  },
+  "factory": {
+    "name_en": "Fuhong Medical",
+    "name_cn": "福宏",
+    "certs_en": "full CE (EU MDR 2017/745) and ISO 13485 certification",
+    "certs_nl": "volledige CE (EU MDR 2017/745) en ISO 13485-certificering",
+    "certs_note": "对外只讲这两项，其余证书（FDA/UKCA/TUV 报告）等回复后再给"
+  },
+  "product": {
+    "model": "",
+    "category_en": "4-wheel mobility scooter",
+    "specs_en": "1.1 m turning circle and 25 cm kerb clearance",
+    "category_nl": "scootmobiel",
+    "specs_nl": "1,1 m draaicirkel en 25 cm stoeprandvrijheid"
+  },
+  "smtp": {
+    "host": "s406k.chinaemail.cn",
+    "port": 465,
+    "user": "xiang.chen@unqcare.com",
+    "pass_file": "D:\\BaiduSyncdisk\\2 @AI编程\\账号\\佳康顺邮箱.txt"
+  },
+  "limits": {
+    "daily_cap": 30,
+    "warmup_days": 1,
+    "warmup_cap": 30,
+    "gap_sec_min": 45,
+    "gap_sec_max": 90,
+    "max_per_minute": 1,
+    "require_verified": true,
+    "send_risky_default": false,
+    "risky_daily_cap": 5,
+    "followup_daily_cap": 15,
+    "followup_after_days": 7
+  },
+  "notes": [
+    "2026-12-08 切到企业域 unqcare.com（佳康顺官网域），SMTP s406k.chinaemail.cn:465 SSL 实测可用；SPF 已配，DMARC p=none",
+    "企业域信誉高于 QQ 免费邮箱，但仍需控制日发量：冷邮件建议 30/天以内、间隔 45-90 秒"
+  ],
+  "imap": {
+    "host": "p406k.chinaemail.cn",
+    "port": 143,
+    "user": "xiang.chen@unqcare.com",
+    "pass_file": "D:\\BaiduSyncdisk\\2 @AI编程\\账号\\佳康顺邮箱.txt",
+    "ssl": false
+  }
+}

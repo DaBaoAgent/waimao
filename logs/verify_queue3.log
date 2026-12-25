@@ -1,0 +1,20 @@
+待校验 180 / 共 185（已有缓存 5）
+  10/180 ... enquiries@meadowmobility.co.uk -> ok
+  20/180 ... info@redlandhealthcare.co.uk -> unreachable
+  30/180 ... beemobile@lineone.net -> ok
+  40/180 ... lynn@bartrams.net -> catch_all
+  50/180 ... steve@brecklandhygiene.com -> catch_all
+  60/180 ... info@inspiremobility.co.uk -> unreachable
+  70/180 ... jeremy@dorsetnursing.co.uk -> ok
+  80/180 ... contact-jersey@mercurydistribution.com -> ok
+  90/180 ... anne@caremob.co.uk -> unreachable
+  100/180 ... info@invictusactive.com -> catch_all
+  110/180 ... info@mtmobiliteit.nl -> catch_all
+  120/180 ... info@pomrevalidatietechniek.nl -> deferred
+  130/180 ... info@jeremiasse.nl -> catch_all
+  140/180 ... info@scootme.nl -> ok
+  150/180 ... info@mobiliteitserviceharskamp.nl -> catch_all
+  160/180 ... info@zorgplazanoord.nl -> ok
+  170/180 ... info@ouderzorgwinkel.nl -> unreachable
+  180/180 ... verkoop@harmtakke.nl -> deferred
+结果分布: {'ok': 72, 'user_unknown': 14, 'catch_all': 43, 'unreachable': 42, 'deferred': 14}

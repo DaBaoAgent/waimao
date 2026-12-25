@@ -1,0 +1,193 @@
+﻿group_id,group_name,country,branches,cities,icp_score,tier,brands,website,phone,email,email_status,email_source,prev_email,bounced_before,action,note
+G001,Health and Care Ltd,GB,1,London,100,A,invacare,http://www.healthandcare.co.uk/,+44 2079 318 766,psimmonds@healthandcare.co.uk,ok,原地址,psimmonds@healthandcare.co.uk,0,send,
+G002,1st Step Mobility Ltd East London,GB,1,London,100,A,invacare,https://1ststepmobility.com/,+44 2088 807 361,info@1ststepmobility.com,ok,原地址,info@1ststepmobility.com,0,send,
+G003,O'Brien Mobility Ltd,GB,1,Middlesborough,100,A,invacare,http://www.obrienmobility.co.uk/,+44 1642 812 778,,user_unknown,,enquiries@obrienmobility.co.uk,1,manual,退信，待换渠道
+G004,Right Choice Mobility,GB,1,London,100,A,invacare,https://www.rightchoicemobility.com/,0208 527 7487,info@rightchoicemobility.com,ok,原地址,info@rightchoicemobility.com,0,send,
+G005,Adapt Life,GB,1,Isleworth,100,A,invacare,https://adaptlife.co.uk/,020 3576 3028,info@adaptlife.co.uk,catch_all,原地址,info@adaptlife.co.uk,0,send_risky,
+G006,Additional Aids Ltd London,GB,1,Twickenham,100,A,invacare,http://www.aamobility.co.uk/,+44 2087 550 022,aamobility@btconnect.com,ok,原地址,aamobility@btconnect.com,0,send,
+G007,Wheel Freedom Ltd,GB,1,CHESSINGTON,100,A,invacare,https://www.wheelfreedom.com/,+44 2030 581 042,info@wheelfreedom.com,catch_all,原地址,info@wheelfreedom.com,0,send_risky,
+G008,Easy Mobility Ltd,GB,1,Ashford,100,A,invacare,http://www.easymobility.co.uk,0330 0581008,service@easymobility.co.uk,ok,域名枚举,info@easymobility.co.uk,1,send,换地址：域名枚举
+G009,EPC Wheelchairs Ltd,GB,1,Staines upon Thames,100,A,invacare,http://www.epc-wheelchairs.co.uk/,(0)1252 547939,sales@epc-wheelchairs.co.uk,ok,原地址,sales@epc-wheelchairs.co.uk,0,send,
+G010,Mobility For You Ltd Guildford,GB,1,Egham,100,A,invacare,http://www.mobilityforyou.co.uk/,0800 3777869,sales@mobilityforyou.co.uk,ok,原地址,sales@mobilityforyou.co.uk,0,send,
+G011,Lifestyle and Mobility Ltd Harlow,GB,1,Harlow,100,A,invacare,http://www.lifestyleandmobility.co.uk/,Phone,info@lifestyleandmobility.co.uk,catch_all,原地址,info@lifestyleandmobility.co.uk,0,send_risky,
+G012,Provida Ltd,GB,1,Slough,100,A,invacare,http://www.provida-uk.com/,+44 1628 600 250,sales@provida-uk.com,ok,原地址,sales@provida-uk.com,0,send,
+G013,Remtec,GB,1,Hempstead,100,A,invacare,http://www.remtec-uk.com/,+44 1442 230 116,sales@remtec-uk.com,catch_all,官网搜索(网关不可验证),hayley@remtec-uk.com,1,send_risky,换地址：官网搜索(网关不可验证)
+G014,Better Mobility,GB,1,Chesham,100,A,invacare,http://www.bettermobility.co.uk/,0808 2959 909,sales@bettermobility.co.uk,catch_all,原地址,sales@bettermobility.co.uk,0,send_risky,
+G015,Meadow Mobility Ltd St Albans,GB,1,Berkhamsted,100,A,invacare,http://www.meadowmobility.co.uk/,+44 1442 865 588,enquiries@meadowmobility.co.uk,ok,原地址,enquiries@meadowmobility.co.uk,0,send,
+G016,Kent Mobility Limited,GB,1,Tonbridge,100,A,invacare,http://kentmobility.co.uk/,+44 1732 770 251,enquiries@kentmobility.co.uk,catch_all,原地址,enquiries@kentmobility.co.uk,0,send_risky,
+G017,Euro Medical Products Ltd,GB,1,Rochester,100,A,invacare,http://www.euromedical.co.uk/,+44 1634 669 759,lfloyd@euromedical.co.uk,unreachable,待复检,lfloyd@euromedical.co.uk,1,hold,退信，待换渠道
+G018,D. G. T. Services Ltd,GB,1,Chelmsford,100,A,invacare,http://www.maplemobility.co.uk,+44 1245 468 834,maplemobility@btconnect.com,ok,原地址,maplemobility@btconnect.com,0,send,
+G019,Easy Mobility Services Ltd Chelmsford,GB,1,Chelmsford,100,A,invacare,http://www.easymobilityservices.co.uk/,01245 258825,sales@easymobilityea.co.uk,catch_all,原地址,sales@easymobilityea.co.uk,0,send_risky,
+G020,Clinicare Supplies Ltd,GB,1,Chatham,100,A,invacare,https://www.clinicaresupplies.com/,+44 8002 985 630,sales@clinicaresupplies.com,ok,原地址,sales@clinicaresupplies.com,0,send,
+G021,Total Mobility Ltd,GB,1,Aldershot,100,A,invacare,http://www.keepactive.co.uk,+44 1252 815756,,user_unknown,,totalmobility@tiscali.co.uk,1,manual,退信，待换渠道
+G022,Able Aid Ltd,GB,1,Leigh-On-Sea,100,A,invacare,http://www.ableaid.co.uk/,+44 1702 470 581,sales@able-aid.com,ok,原地址,sales@able-aid.com,0,send,
+G023,Country Lifestyle Ltd,GB,1,Maidstone,100,A,invacare,http://clsmobility.co.uk/,+44 1622 863 300,info@countrylifestyles.co.uk,catch_all,原地址,info@countrylifestyles.co.uk,0,send_risky,
+G024,Sun Mobility Ltd,GB,1,Reading,100,A,invacare,https://www.sunmobility.co.uk/,+44 1189 314 999,info@sunmobility.co.uk,ok,官网重抓,sun.mobility@fsmail.net,1,send,换地址：官网重抓
+G025,Aylesbury Mobility Centre,GB,1,Aylesbury,100,A,invacare,https://www.gerald-simonds.co.uk/,01296 380200,customer.service@gerald-simonds.co.uk,ok,原地址,customer.service@gerald-simonds.co.uk,0,send,
+G026,Redland Healthcare Ltd,GB,1,Reading,100,A,invacare,http://www.redlandhealthcare.co.uk/,+44 1189 560 800,sales@redlandhealthcare.co.uk,ok,域名枚举,info@redlandhealthcare.co.uk,1,send,换地址：域名枚举
+G027,Ability-Plus Sittingbourne,GB,1,Sittingbourne,100,A,invacare,https://www.ability-plus.co.uk/,Phone,info@ability-plus.co.uk,unreachable,待复检,info@ability-plus.co.uk,0,hold,
+G028,The Wheelchair OTs,GB,1,Hassocks,100,A,invacare,https://www.thewheelchairots.co.uk/,07450 162602 07941 534192,info@thewheelchairots.co.uk,ok,原地址,info@thewheelchairots.co.uk,0,send,
+G029,GRX Life Ltd,GB,1,Alton,100,A,invacare,http://www.grxlife.com,01420 383102,ryan@grxlife.com,ok,原地址,ryan@grxlife.com,0,send,
+G030,Cambridge Mobility Ltd,GB,2,Cambridge,100,A,invacare,http://www.cambridgemobility.co.uk/,+44 1223 830 084,cammobility@btconnect.com,ok,原地址,cammobility@btconnect.com,0,send,
+G031,Southern Mobility Services Ltd,GB,2,Basingstoke;Eastbourne,100,A,invacare,https://www.southernmobilityservices.co.uk/,+44 1256 335 900,info@southernmobilityservices.co.uk,catch_all,原地址,info@southernmobilityservices.co.uk,0,send_risky,
+G032,Wightman & Parrish Ltd,GB,1,Hailsham,100,A,invacare,https://www.w-p.co.uk/,+44 1323 445 001,sales@w-p.co.uk,ok,原地址,sales@w-p.co.uk,0,send,
+G033,True Mobility Ltd,GB,1,Didcot,100,A,invacare,http://truemobility.co.uk,01235 519777,admin@truemobility.co.uk,catch_all,原地址,admin@truemobility.co.uk,0,send_risky,
+G034,Russell Mobility Ltd,GB,1,Worthing,100,A,invacare,http://www.russellsmobility.co.uk,+44 1903 231578,jkingston@live.co.uk,ok,原地址,jkingston@live.co.uk,0,send,
+G035,Bee Mobile Ltd,GB,1,Cambridge,100,A,invacare,http://www.beemobile.co.uk/about-bee-mobile/,+44 1223 246 425,beemobile@lineone.net,ok,原地址,beemobile@lineone.net,0,send,
+G036,Qualcare Medical Supplies Ltd,GB,1,Bicester,100,A,invacare,http://www.qualcaremedical.co.uk/,+44 1869 324 594,sales@qualcaremedical.co.uk,unreachable,待复检,sales@qualcaremedical.co.uk,1,hold,退信，待换渠道
+G037,Shire Mobility Ltd Bicester,GB,1,Bicester,100,A,invacare,http://www.shiremobility.co.uk/,01869 253976,info@shiremobility.co.uk,unreachable,待复检,info@shiremobility.co.uk,0,hold,
+G038,Mobility and Comfort Ltd,GB,1,Bognor Regis,100,A,invacare,https://mobilityandcomfort.co.uk/,Phone,info@mobilityandcomfort.co.uk,unreachable,待复检,info@mobilityandcomfort.co.uk,0,hold,
+G039,Draft Wheelchairs Ltd,GB,1,Huntingdon,100,A,invacare,http://www.draftwheelchairs.com/,+44 1480 451 247,jon@draftwheelchairs.co.uk,unreachable,待复检,jon@draftwheelchairs.co.uk,1,hold,退信，待换渠道
+G040,Action 2 Mobility,GB,1,Rushden,100,A,invacare,http://www.action2mobility.co.uk/,+44 1933 414 978,info@onerehab.co.uk,ok,域名枚举,john.davey@onerehab.co.uk,1,send,换地址：域名枚举
+G041,Cavendish Health Care Ltd,GB,1,Waterlooville,100,A,invacare,http://www.cavendishhealthcare.co.uk/,+44 2392 255 600,info@cavendishhealthcare.co.uk,ok,原地址,info@cavendishhealthcare.co.uk,0,send,
+G042,Winchester Mobility Ltd,GB,1,Hampshire,100,A,invacare,https://www.winchestermobility.co.uk/,01962 582670,sales@winchestermobility.co.uk,catch_all,原地址,sales@winchestermobility.co.uk,0,send_risky,
+G043,Recare Ltd,GB,1,Witney,100,A,invacare,http://www.recare.co.uk,+44 1993 880 200,service@recare.co.uk,ok,域名枚举,info@recare.co.uk,1,send,换地址：域名枚举
+G044,Bartrams Associates Limited,GB,1,Ely,100,A,invacare,http://www.bartrams.net/,+44 1353 778 756,lynn@bartrams.net,catch_all,原地址,lynn@bartrams.net,0,send_risky,
+G045,TMS Mobility,GB,1,Edmunds,100,A,invacare,https://www.tmsmobility.co.uk/,01284 700768,tmsmobility@btconnect.com,ok,原地址,tmsmobility@btconnect.com,0,send,
+G046,Cinque Ports Mobility Ltd,GB,1,Kent,100,A,invacare,https://cinqueportsmobility.com/,01303 850760,info@cinqueportsmobility.com,ok,原地址,info@cinqueportsmobility.com,0,send,
+G047,Lewis Mobility Ltd,GB,1,Portsmouth,100,A,invacare,http://www.lewismobility.webeden.co.uk,+44 2392 669 540,lewismobility@gmail.com,ok,原地址,lewismobility@gmail.com,0,send,
+G048,Safe Hands Mobility (Folkestone),GB,1,Folkestone,100,A,invacare,https://www.safehandsmobility.co.uk/,01303 274574,folkestone@shmobility.co.uk,catch_all,原地址,folkestone@shmobility.co.uk,0,send_risky,
+G049,Solent Mobility Centre,GB,1,Lee-on-the-Solent,100,A,invacare,http://solentmobility.co.uk/,+44 239200 9999,cs@solent-ltd.co.uk,ok,官网重抓,info@solentmobility.co.uk,1,send,换地址：官网重抓
+G050,The Hearing & Mobility Shop Ltd,GB,1,Marlborough,100,A,invacare,https://thehearingandmobilitystore.co.uk/,01793815083,wiltshiremobility@mail.com,ok,原地址,wiltshiremobility@mail.com,0,send,
+G051,Care Plus Mobility Ltd,GB,1,Swindon,100,A,invacare,http://www.careplusmobility.co.uk,+44 8000 746 612,info@cpm2009.co.uk,ok,原地址,info@cpm2009.co.uk,0,send,
+G052,Cotswold Mobility Ltd,GB,1,Cheltenham,100,A,invacare,http://www.cotswoldmobility.co.uk,+44 1608 658 899,info@cotswoldmobility.co.uk,ok,原地址,info@cotswoldmobility.co.uk,0,send,
+G053,Ortomotion Limited,GB,1,Corby,100,A,invacare,http://www.ortomotion.com/,+44 1536 407 000,info@ortomotion.com,ok,原地址,info@ortomotion.com,0,send,
+G054,Breckland Mobility,GB,1,Thetford,100,A,invacare,http://www.brecklandhealthcare.co.uk/,+44 1842 752 876,steve@brecklandhygiene.com,catch_all,原地址,steve@brecklandhygiene.com,0,send_risky,
+G055,Mobility Aids Centre Ltd,GB,1,Peterborough,100,A,invacare,http://www.themobilityaidscentre.co.uk/,+44 1733 344 930,jason@mobaids.co.uk,ok,原地址,jason@mobaids.co.uk,0,send,
+G056,Island Mobility Ltd,GB,1,Newport,100,A,invacare,http://www.islandmobility.co.uk,+44 1983 530 000,info@islandmobility.co.uk,catch_all,原地址,info@islandmobility.co.uk,0,send_risky,
+G057,A6 Mobility Ltd,GB,1,Harborough,100,A,invacare,http://www.a6mobility.co.uk/,+44 1536 764 700,janice@a6mobility.co.uk,unreachable,待复检,janice@a6mobility.co.uk,1,hold,退信，待换渠道
+G058,Mobility Your Way Ltd - Market Harborough,GB,1,Harborough,100,A,invacare,https://www.mobilityyourway.co.uk,01858 469998,,user_unknown,,marketharbrough@mobilityyourway.co.uk,1,manual,退信，待换渠道
+G059,Shelden Healthcare Ltd,GB,1,Rugby,100,A,invacare,http://www.shelden-healthcare.co.uk/,+44 1455 282 080,dean.greenwood@shelden-healthcare.co.uk,ok,原地址,dean.greenwood@shelden-healthcare.co.uk,0,send,
+G060,Inspire Mobility Ltd,GB,1,Salisbury,100,A,invacare,http://www.inspiremobility.co.uk/,+44 1722 323 666,info@inspiremobility.co.uk,unreachable,待复检,info@inspiremobility.co.uk,0,hold,
+G061,Assured Mobility Ltd Cirencester,GB,1,Cirencester,100,A,invacare,http://www.assuredmobility.co.uk,+44 1285 651 512,sales@assuredmobilityltd.co.uk,ok,原地址,sales@assuredmobilityltd.co.uk,0,send,
+G062,Medequip Assistive Tech. Ltd Calne,GB,1,Calne,100,A,invacare,http://www.medequipuk.com,+44 1249 815 052,,catch_all,,andy.brown@medequip-uk.com,1,manual,退信，待换渠道
+G063,Wenman Healthcare,GB,1,Warwick,100,A,invacare,http://www.wenmanhealthcare.co.uk,+44 1926 624 432,info@wenmanhealthcare.co.uk,ok,原地址,info@wenmanhealthcare.co.uk,0,send,
+G064,Care Outlet Ltd,GB,1,Rugby,100,A,invacare,https://careoutlet.co.uk/,0800 112 3377,customercare@careoutlet.co.uk,unreachable,待复检,customercare@careoutlet.co.uk,1,hold,退信，待换渠道
+G065,Active Mobility Ltd Dorchester,GB,2,Avon;Dorchester,100,A,invacare,http://www.active-mobility.co.uk,+44 1305 213 141,poundbury@active-mobility.co.uk,catch_all,原地址,poundbury@active-mobility.co.uk,0,send_risky,
+G066,Oakham Mobility Healthcare,GB,1,Rutland,100,A,invacare,https://www.oakhammobility.co.uk/,+44 1572 759 176,sales@aspire2.co.uk,catch_all,官网搜索(网关不可验证),rich@oakhammobility.co.uk,1,send_risky,换地址：官网搜索(网关不可验证)
+G067,Optimum Mobility Ltd,GB,1,Malmesbury,100,A,invacare,http://www.optimummobility.co.uk/,+44 1666 840 060,sales@optimummobility.co.uk,deferred,待复检,sales@optimummobility.co.uk,1,hold,退信，待换渠道
+G068,Mobility Services Midlands,GB,3,Coldfield;Kidderminster;Leicester,100,A,invacare,http://www.mobilityserviceskidderminster.com/,+44 1562 743 660,mobilityservicesmids@blueyonder.co.uk,ok,原地址,mobilityservicesmids@blueyonder.co.uk,0,send,
+G069,Multicare Ltd,GB,1,Coventry,100,A,invacare,https://www.multicaremedical.co.uk/,+44 2476 472 600,info@multicare.co.uk,catch_all,原地址,info@multicare.co.uk,0,send_risky,
+G070,Midland Mobility Limited,GB,1,Coventry,100,A,invacare,http://www.midlandmobility.co.uk/,+44 2476 471 124,sales@midlandmobility.co.uk,unreachable,待复检,sales@midlandmobility.co.uk,0,hold,
+G071,Indy Ltd,GB,1,Evesham,100,A,invacare,http://www.my-indy.co.uk/,+44 8450 716 233,elizabeth.usher@my-indy.co.uk,catch_all,原地址,elizabeth.usher@my-indy.co.uk,0,send_risky,
+G072,Seth and Sons Mobility Ltd,GB,1,Spalding,100,A,invacare,http://sethandsons.co.uk/,+44 1406 422 052,sales@sethandsons.freeserve.co.uk,unreachable,待复检,sales@sethandsons.freeserve.co.uk,0,hold,
+G073,Disabled Care & Mobility Ltd,GB,1,Cheltenham,100,A,invacare,http://www.dcmglos.co.uk/,+44 1242 524 963,info@dcmglos.co.uk,ok,原地址,info@dcmglos.co.uk,0,send,
+G074,Premier Mobility Burton Ltd,GB,2,Burton upon Trent;Hinckley,100,A,invacare,http://www.burtonpremiermobility.com/,+44 1283 547 726,mail@burtonpremiermobility.com,unreachable,待复检,mail@burtonpremiermobility.com,0,hold,
+G075,Chas A Blatchford & Sons Ltd,GB,1,Leicester,100,A,invacare,http://www.blatchford.co.uk/,+44 1162 584 695,,user_unknown,,caroline.desjardines@blatchford.co.uk,1,manual,退信，待换渠道
+G076,King's Lynn Mobility Centre,GB,1,Lynn,100,A,invacare,http://www.kingslynnmobilitycentre-norfolk.co.uk/,+44 1553 768 751,sarah.burt01@btinternet.com,ok,待复检,sarah.burt01@btinternet.com,1,send,退信，待换渠道；12-24 复检转 ok
+G077,Dorset Nursing Supplies Ltd Bournemouth,GB,1,Christchurch,100,A,invacare,http://www.dorset-nursing.co.uk/,+44 202 425 070,jeremy@dorsetnursing.co.uk,ok,原地址,jeremy@dorsetnursing.co.uk,0,send,
+G078,Nopac Midlands Ltd,GB,1,Nuneaton,100,A,invacare,http://www.nopacltd.co.uk/,+44 1455 212 482,sally@nopacmidlands.co.uk,unreachable,待复检,sally@nopacmidlands.co.uk,0,hold,
+G079,Mendip Mobility,GB,1,Trowbridge,100,A,invacare,http://www.mendipmobility.co.uk/,+44 1373 464 373,contact-jersey@mercurydistribution.com,ok,原地址,contact-jersey@mercurydistribution.com,0,send,
+G080,Consolor Ltd,GB,1,Bournemouth,100,A,invacare,http://www.consolor.co.uk,+44 1202 827 650,simon@consolor.co.uk,catch_all,原地址,simon@consolor.co.uk,0,send_risky,
+G081,Premiere Healthcare Ltd Gloucester,GB,1,Gloucester,100,A,invacare,http://www.premiere-healthcare.co.uk/,+44 1684 297818,info@premiere-healthcare.co.uk,ok,域名枚举,sales@premiere-healthcare.co.uk,1,send,换地址：域名枚举
+G082,ABC Mobility Ltd,GB,1,Birmingham,100,A,invacare,http://www.abcmobility.co.uk/,+44 1216 056 927,,user_unknown,,charlie@abcmobility.co.uk,1,manual,退信，待换渠道
+G083,Rapid Mobility Ltd - Poole,GB,1,Poole,100,A,invacare,https://www.rapidmobilityltd.com/,01202 680666,rapidmobilitypoole@gmail.com,ok,原地址,rapidmobilitypoole@gmail.com,0,send,
+G084,Adaptiv Mobility,GB,1,Forum,100,A,invacare,https://adaptivsports.co.uk/,01258 423228,info@adaptiv-sports.co.uk,catch_all,原地址,info@adaptiv-sports.co.uk,0,send_risky,
+G085,Ideas In Action (Midlands) Ltd,GB,1,Birmingham,100,A,invacare,http://www.stechfordmobility.co.uk/,+44 121 783 6363,,user_unknown,,ideasinaction@msn.com,1,manual,退信，待换渠道
+G086,A M Mobility Ltd,GB,1,Birmingham,100,A,invacare,http://www.ammobility.co.uk/,+44 1216 886 230,enquiries@ammobility.co.uk,ok,原地址,enquiries@ammobility.co.uk,0,send,
+G087,Bromakin Wheelchairs Ltd,GB,1,Loughborough,100,A,invacare,http://www.bromakin.co.uk/,+44 1509 217 569,sales@bromakin.co.uk,ok,原地址,sales@bromakin.co.uk,0,send,
+G088,Protec Mobility Ltd,GB,1,Grantham,100,A,invacare,http://www.protecmobility.co.uk,+44 1476 592 030,,user_unknown,,protechmobility@hotmail.co.uk,1,manual,退信，待换渠道
+G089,IRM Mobility & Healthcare,GB,1,Bristol,100,A,invacare,http://www.mobilitystore.co.uk,+44 1454 326 655,sales@irm-bristol.co.uk,ok,原地址,sales@irm-bristol.co.uk,0,send,
+G090,Pearce Bros Services Ltd,GB,1,Bristol,100,A,invacare,http://www.pearcebrosmobility.co.uk/,+44 1454 313 556,info@pearcebrosmobility.co.uk,ok,原地址,info@pearcebrosmobility.co.uk,0,send,
+G091,Magbility Ltd,GB,1,Bromsgrove,100,A,invacare,http://www.magbility.co.uk,+44 1527 837076,sales@magbility.co.uk,unreachable,待复检,sales@magbility.co.uk,0,hold,
+G092,Countrywide Mobility Service Ltd,GB,1,Worcester,100,A,invacare,https://www.countrywide-mobility.co.uk/,+44 1506 114 9190,,user_unknown,,info@countrywide-mobility.co.uk,0,manual,
+G093,OTS Ltd (OT Stores),GB,1,Malvern,100,A,invacare,https://www.otstores.co.uk/,+44 8452 607 061,sue@otstores.co.uk,catch_all,原地址(网关不可验证),sue@otstores.co.uk,0,send_risky,
+G094,Elite Mobility Ltd,GB,1,Bristol,100,A,invacare,http://www.elitemobility.co.uk/,+44 8001 695 910,info@elitemobility.co.uk,ok,原地址,info@elitemobility.co.uk,0,send,
+G095,Murrays Healthcare ltd,GB,1,Quinton,100,A,invacare,http://www.murrays.co.uk/,+44 1214 222 103,quinton@pharmacy.murrays.co.uk,unreachable,待复检,quinton@pharmacy.murrays.co.uk,0,hold,
+G096,Beactive Mobility Ltd,GB,1,Lowestoft,100,A,invacare,http://www.beactivemobility.co.uk/,+44 1502 568 848,jane@beactivemobility.co.uk,ok,原地址,jane@beactivemobility.co.uk,0,send,
+G097,Health Care Services Ltd,GB,1,Nottingham,100,A,invacare,http://hcsuk.co.uk/,+44 1773 713 713,sales@hcsuk.co.uk,ok,待复检,sales@hcsuk.co.uk,0,send,12-24 复检转 ok
+G098,Key Mobility Ltd,GB,1,Nottingham,100,A,invacare,http://www.osteopoise.com/,+44 1949 831 444,sales@bin-to.co.uk,unreachable,待复检,sales@bin-to.co.uk,0,hold,
+G099,Style Mobility Ltd,GB,1,Yarmouth,100,A,invacare,https://www.stylemobility.co.uk/,01493 333424,info@stylemobility.co.uk,unreachable,待复检,info@stylemobility.co.uk,0,hold,
+G100,Broadland Mobility,GB,1,Yarmouth,100,A,invacare,http://www.broadlandmobility.co.uk/,+44 1405 761 286,jan@bodysmobility.com,unreachable,待复检,jan@bodysmobility.com,0,hold,
+G101,Care & Mobility Ltd Wolverhampton,GB,1,Willenhall,100,A,invacare,http://www.theunlimitedcompany.co.uk/care-and-mobility,+44 1922 400 344,anne@caremob.co.uk,unreachable,待复检,anne@caremob.co.uk,0,hold,
+G102,Capitol Mobility Services Ltd Bilston,GB,1,Bilston,100,A,invacare,http://www.capitolmobility.co.uk/,+44 1902 409 929,,user_unknown,,capitolbilston@onebillinternet.co.uk,0,manual,
+G103,Care Matters Mobility Ltd Newark,GB,1,Newark,100,A,invacare,https://www.caremattersmobilitynewark.co.uk/,+44 1636 673 393,claire@caremattersnewark.co.uk,unreachable,待复检,claire@caremattersnewark.co.uk,0,hold,
+G104,Clark & Partners Limited Derby,GB,1,Derby,100,A,invacare,http://clarkshop.co.uk/,+44 1159 309 400,tsalmon@clarkandpartners.co.uk,unreachable,待复检,tsalmon@clarkandpartners.co.uk,0,hold,
+G105,Invictus Active,GB,1,Wolverhampton,100,A,invacare,https://www.invictusactive.com/,0800 8321916,info@invictusactive.com,catch_all,原地址(网关不可验证),info@invictusactive.com,0,send_risky,
+G106,KMA Mobility Ltd,GB,1,Ilkeston,100,A,invacare,http://www.kmamobilitystairlifts.co.uk/,+44 1159 443 838,karensma@btconnect.com,unreachable,待复检,karensma@btconnect.com,0,hold,
+G107,Mike's Mobility,GB,1,Nottingham,100,A,invacare,https://www.mikesmobilitynottingham.co.uk/,Phone,admin@mikesmobility.co.uk,unreachable,待复检,admin@mikesmobility.co.uk,0,hold,
+G108,Springhill Mobility,GB,1,Wolverhampton,100,A,invacare,http://www.springhillmobility.co.uk/,+44 1902 546 549,,user_unknown,,springhillmobility@talktalk.net,0,manual,
+G109,Seacroft Mobility Ltd,GB,1,Skegness,100,A,invacare,http://www.seacroftmobility.com/,+44 1754 762 916,enquiries@seacroftmobility.com,ok,原地址,enquiries@seacroftmobility.com,0,send,
+G110,Disable Aids (Cannock) Ltd,GB,1,Cannock,100,A,invacare,http://disableaids.com/,+44 1543 570 341,chris.pearson@disableaids.com,ok,原地址,chris.pearson@disableaids.com,0,send,
+G111,Specialised Orthotic Ltd,GB,1,Staffordshire,100,A,invacare,http://www.specialisedorthoticservices.co.uk/,+44 1283 520 400,sroe@specialorthotic.com,unreachable,待复检,sroe@specialorthotic.com,0,hold,
+G112,Midshires Group Ltd,GB,1,Rugeley,100,A,invacare,http://www.midshiresgroup.co.uk/,01889 582332,web@midshiresgroup.co.uk,ok,原地址,web@midshiresgroup.co.uk,0,send,
+G113,Wilmott Mobility Ltd,GB,1,Yatton,100,A,invacare,https://www.wilmottmobility.co.uk/,+44 1934 838 363,info@wilmottmobility.co.uk,ok,原地址,info@wilmottmobility.co.uk,0,send,
+G114,TPG Disableaids Ltd,GB,1,Hereford,100,A,invacare,https://tpg-disableaids.co.uk/,+44 1432 351 666,enquiries@tpg-disableaids.co.uk,ok,原地址,enquiries@tpg-disableaids.co.uk,0,send,
+G115,Zorgshop Heiloo,NL,1,Heiloo,100,A,invacare;van os,https://dezorgshop.nl/,071 21 00 148,info@zorgshopheiloo.nl,catch_all,原地址(网关不可验证),info@zorgshopheiloo.nl,0,send_risky,
+G116,Basketball Experience NL,NL,1,Sprang Capelle,100,A,invacare,https://basketballexperience.nl/,06 - 21368854,info@basketballexperience.nl,catch_all,原地址(网关不可验证),info@basketballexperience.nl,0,send_risky,
+G117,Medipoint Tilburg WMO,NL,1,Tilburg,100,A,alber;dhg;invacare;küschall;linido;van os,https://www.medipoint.nl,088 - 102 01 00,wmo.tilburg@medipoint.nl,ok,原地址,wmo.tilburg@medipoint.nl,0,send,
+G118,MTMobiliteit,NL,1,Mijdrecht,100,A,alber;invacare;küschall,http://www.mtmobiliteit.nl,085 - 212 98 11,info@mtmobiliteit.nl,catch_all,原地址(网关不可验证),info@mtmobiliteit.nl,0,send_risky,
+G119,Weerheim Revalidatie Techniek,NL,1,Barneveld,100,A,alber;invacare;küschall,http://www.weerheim.org/,0342 - 41 27 63,info@weerheim.org,ok,待复检,info@weerheim.org,0,send,12-24 复检转 ok
+G120,Meyra WoonCare B.V.,NL,2,Amsterdam;Nieuwegein,100,A,alber;invacare;küschall,http://www.wooncare.nl,0252 - 36 31 00,info@wooncare.nl,ok,原地址,info@wooncare.nl,0,send,
+G121,Multihoek Zorgshop,NL,1,Oostburg,100,A,alber;invacare;küschall,http://www.multihoekzorgshop.nl,0117 - 30 84 97,,no_email,,,0,manual,
+G122,Vegro Thuiszorgwinkel,NL,2,Amsterdam;Emmen,100,B,dhg;linido,,0800-2887766,,user_unknown,,verkoop@vegro.info,0,manual,
+G123,Meneer Kooi,NL,1,Drachten,100,A,invacare;van os,http://www.meneerkooi.nl,088 - 111 40 00,hallo@meneerkooi.nl,ok,原地址,hallo@meneerkooi.nl,0,send,
+G124,Kersten Almelo,NL,1,Almelo,100,A,alber;invacare;küschall;tga;van os,http://www.kerstenhulpmiddelen.nl,088 - 500 59 50,wmovestigingalmelo@kerstenhulpmiddelen.nl,unreachable,待复检,wmovestigingalmelo@kerstenhulpmiddelen.nl,0,hold,
+G125,Doove Care Group,NL,1,Waddinxveen,100,A,alber;invacare;küschall;van os,https://www.doove.nl/,0182 - 62 49 00,info@doove.nl,ok,原地址,info@doove.nl,0,send,
+G126,Double Performance,NL,1,Moordrecht,100,A,alber;invacare;küschall,http://www.doubleperformance.nl/,0182 - 57 38 33,reacties@doubleperformance.nl,catch_all,原地址(网关不可验证),reacties@doubleperformance.nl,0,send_risky,
+G127,POM Revalidatietechniek,NL,1,Ubbergen,100,A,alber;dhg;invacare;küschall;linido,http://www.pomrevalidatietechniek.nl,024 - 365 95 50,info@pomrevalidatietechniek.nl,ok,待复检,info@pomrevalidatietechniek.nl,0,send,12-24 复检转 ok
+G128,Rolstoel Service Nijmegen (RSN),NL,1,Wijchen,100,A,alber;invacare;küschall,http://www.rolstoelservice.nl,024 - 356 32 32,info@rolstoelservice.nl,unreachable,待复检,info@rolstoelservice.nl,0,hold,
+G129,Scootmobiel Plezier,NL,1,Giessenburg,100,A,alber;invacare;küschall,http://www.scootmobielplezier.nl,0184 - 65 49 27,info@scootmobielplezier.nl,unreachable,待复检,info@scootmobielplezier.nl,0,hold,
+G130,MHG,NL,1,Dordrecht,100,A,alber;invacare;küschall,https://www.mhg.nl/,078 - 618 66 88,info@mhg.nl,ok,原地址,info@mhg.nl,0,send,
+G131,GOEDmobiel,NL,1,Ede,100,A,alber;invacare;küschall,http://www.goedmobiel.nl,0318 - 69 04 71,info@goedmobiel.nl,unreachable,待复检,info@goedmobiel.nl,0,hold,
+G132,Scootmobiel Polanen,NL,1,Zoetermeer,100,A,alber;invacare;küschall,http://www.scootmobielpolanen.nl,079 - 737 02 45,info@scootmobielpolanen.nl,deferred,待复检,info@scootmobielpolanen.nl,0,hold,
+G133,Mobiliteit & Comfort,NL,1,Etten-Leur,100,A,alber;invacare;küschall;van os,http://www.mobiliteitencomfort.nl/,076 - 508 99 39,info@mobiliteitencomfort.nl,ok,待复检,info@mobiliteitencomfort.nl,0,send,12-24 复检转 ok
+G134,Health2Work,NL,1,Surhuisterveen,100,A,alber;invacare;küschall,https://www.health2work.nl/,088 - 240 00 60,info@health2work.nl,ok,原地址,info@health2work.nl,0,send,
+G135,Mobiliteit op Maat,NL,1,Waalwijk,100,A,alber;invacare;küschall,http://www.mobiliteitopmaat.nl/,0416 - 560 160,info@mobiliteitopmaat.com,ok,原地址,info@mobiliteitopmaat.com,0,send,
+G136,CombiComfort,NL,1,Goes,100,A,alber;dhg;invacare;küschall;linido,http://www.combicomfort.nl,0113 - 34 10 49,info@combicomfort.nl,catch_all,待复检,info@combicomfort.nl,0,send_risky,12-24 复检转 catch_all
+G137,MediReva Revalidatie,NL,1,Maastricht,100,A,alber;dhg;invacare;küschall;linido;van os,http://www.medireva.nl,043 - 604 92 22,,user_unknown,,info.revalidatie@medireva.nl,0,manual,
+G138,Mobility & you,NL,1,Amersfoort,100,A,alber;invacare;küschall;triride;van os,http://www.mobility-you.nl,035 - 711 87 11,info@mobility-you.nl,catch_all,原地址(网关不可验证),info@mobility-you.nl,0,send_risky,
+G139,Stuurman Sport Rolstoel Service,NL,1,Putten,100,A,alber;invacare;küschall,http://www.stuurmansport.nl,06 - 621 25 70 01,info@stuurmansport.nl,catch_all,原地址(网关不可验证),info@stuurmansport.nl,0,send_risky,
+G140,Jeremiasse,NL,1,Kapelle,100,A,alber;dhg;invacare;küschall;linido;quickie;van os,http://www.jeremiasse.nl,0113 - 21 12 74,info@jeremiasse.nl,catch_all,原地址(网关不可验证),info@jeremiasse.nl,0,send_risky,
+G141,De-Zorgwinkel,NL,1,Epe,100,A,alber;invacare;küschall;van os,http://www.de-zorgwinkel.nl,0578 - 84 64 31,info@de-zorgwinkel.nl,unreachable,待复检,info@de-zorgwinkel.nl,0,hold,
+G142,Van der Mark Thuiszorgwinkel Numansdorp,NL,1,Numansdorp,100,A,alber;invacare;küschall;van os,https://www.vandermarkzorghulpmiddelen.nl/,0186 - 57 35 85,info@vandermarkzorghulpmiddelen.nl,ok,原地址,info@vandermarkzorghulpmiddelen.nl,0,send,
+G143,Welzorg Shop,NL,1,Vianen,100,A,alber;invacare;küschall,http://www.welzorg.nl,088 - 001 67 66,webshop@welzorg.nl,ok,原地址,webshop@welzorg.nl,0,send,
+G144,Diepeveen Revalidatie,NL,1,Ede,100,A,alber;dhg;invacare;küschall;linido,http://www.diepeveenrevalidatie.nl/,0318 - 65 24 44,info@diepeveenrevalidatie.nl,ok,原地址,info@diepeveenrevalidatie.nl,0,send,
+G145,MediPlus,NL,1,Breda,100,A,alber;invacare;küschall,http://www.mediplus.nl,076 - 711 51 00,info@medi-plus.nl,deferred,待复检,info@medi-plus.nl,0,hold,
+G146,Comfort en Welzijn Kossen,NL,1,Den Helder,100,A,van os,https://comfortenwelzijn.nl,Afspraak maken? Bel 0223 616 212,info@comfortenwelzijn.nl,ok,原地址,info@comfortenwelzijn.nl,0,send,
+G147,De Graaf Mobiliteit,NL,1,Opmeer,100,A,van os,https://degraafmobiliteit.nl,0226-355546,info@degraafmobiliteit.nl,catch_all,原地址(网关不可验证),info@degraafmobiliteit.nl,0,send_risky,
+G148,Duurzaam Mobiel,NL,1,Boxmeer,100,A,van os,https://duurzaammobiel.info,0485 – 578660,info@duurzaammobiel.info,ok,待复检,info@duurzaammobiel.info,0,send,12-24 复检转 ok
+G149,Mobiliteit en Sport,NL,1,Oss,100,A,van os,https://mobiliteitensport.nl,+316 519 258 16,dave@mobiliteitensport.nl,ok,待复检,dave@mobiliteitensport.nl,0,send,12-24 复检转 ok
+G150,ScootMe,NL,1,Waalwijk,100,A,sterling;van os;vermeiren,https://scootme.nl,(06) 44 019 686,info@scootme.nl,ok,原地址,info@scootme.nl,0,send,
+G151,Roll-on Mobilitycare,NL,1,Hapert,100,A,van os,https://roll-on.nl,0497 - 38 75 42,info@roll-on.nl,ok,原地址,info@roll-on.nl,0,send,
+G152,Timmers MediCare,NL,1,Roosendaal,100,A,van os,https://timmersmedicare.nl,0165 560 609,info@timmersmedicare.nl,ok,原地址,info@timmersmedicare.nl,0,send,
+G153,Scootpallet,NL,1,Kaatsheuvel,100,A,van os,https://scootpallet.nl,+31 (0)6 44 50 60 70,info@scootpallet.nl,ok,原地址,info@scootpallet.nl,0,send,
+G154,Scootmobiel-comfortabel,NL,1,Oosterhout,100,A,pride;robooter;sterling;sunrise;van os;vermeiren,https://scootmobiel-comfortabel.nl,Bel +31(0)162 – 229 405 Ma-vr 09:30 – 16:30 uur Za 09:30 – 14:00 uur,info@scootmobiel-comfortabel.nl,catch_all,原地址(网关不可验证),info@scootmobiel-comfortabel.nl,0,send_risky,
+G155,Scoot2Be,NL,1,Eersel,100,A,pride;sterling;van os,https://scoot2be.nl,0497-518805,info@scoot2be.nl,catch_all,原地址(网关不可验证),info@scoot2be.nl,0,send_risky,
+G156,Techzorg,NL,1,Wagenberg,100,A,pride;van os,https://techzorg.nl,Bel 06 53 27 60 30,info@techzorg.nl,ok,待复检,info@techzorg.nl,0,send,12-24 复检转 ok
+G157,Zorgwinkeldebus,NL,1,Waalre,100,A,van os,https://zorgwinkeldebus.nl,040 368 82 75,info@zorgwinkeldebus.nl,ok,原地址,info@zorgwinkeldebus.nl,0,send,
+G158,Mobiliteit Service Harskamp,NL,1,Harskamp,100,A,pride;van os,https://mobiliteitserviceharskamp.nl,📞 Bel ons direct,info@mobiliteitserviceharskamp.nl,catch_all,原地址(网关不可验证),info@mobiliteitserviceharskamp.nl,0,send_risky,
+G159,Medimpex,NL,1,Tiel,100,A,van os,https://medimpex.nl,0344 615 300,info@medimpex.nl,ok,原地址,info@medimpex.nl,0,send,
+G160,Thuismobiel.nl,NL,1,Putten,100,A,van os,https://thuismobiel.nl,0341-745062,info@thuismobiel.nl,catch_all,原地址(网关不可验证),info@thuismobiel.nl,0,send_risky,
+G161,Exello,NL,1,Cothen,100,A,van os,https://exello.nl,0343-561190,info@exello.nl,ok,原地址,info@exello.nl,0,send,
+G162,Orthocor,NL,1,Drunen,100,A,permobil;tga;van os,https://orthocor.nl,0416-377085,info@orthocor.nl,catch_all,原地址(网关不可验证),info@orthocor.nl,0,send_risky,
+G163,Scootmobiel Service Nijverdal,NL,1,Nijverdal,100,A,pride;van os,https://scootmobielservicenijverdal.nl,0548 - 85 96 33,info@scootmobielservicenijverdal.nl,ok,待复检,info@scootmobielservicenijverdal.nl,0,send,12-24 复检转 ok
+G164,De Welzijnwinkel,NL,1,Sneek,100,A,van os,https://dewelzijnwinkel.nl,0515 - 240 240,info@dewelzijnwinkel.nl,catch_all,原地址(网关不可验证),info@dewelzijnwinkel.nl,0,send_risky,
+G165,Kymco EnJoy,NL,1,Hardenberg,100,A,van os,https://kymcoenjoy.nl,0523 234575,info@kymcoenjoy.nl,unreachable,待复检,info@kymcoenjoy.nl,0,hold,
+G166,Zorgplaza Roden,NL,1,Roden,100,A,van os,https://zorgplazanoord.nl,050-7370340,info@zorgplazanoord.nl,ok,原地址,info@zorgplazanoord.nl,0,send,
+G167,Scogo,NL,1,Venlo,100,A,van os,https://scogo.nl,088-2012222,info@scogo.nl,deferred,待复检,info@scogo.nl,0,hold,
+G168,De Zorgoutlet,NL,1,Almere,100,A,van os,https://dezorgoutlet.nl,036-525 87 41,info@dezorgoutlet.nl,catch_all,原地址(网关不可验证),info@dezorgoutlet.nl,0,send_risky,
+G169,Mobi Care Stadskanaal,NL,1,Stadskanaal,100,A,van os,http://mobi-care.nl,0599-822 922,info@mobi-care.nl,catch_all,原地址(网关不可验证),info@mobi-care.nl,0,send_risky,
+G170,RSR,NL,1,Raamsdonksveer,100,A,sunrise;van os,http://rsr.nl,+31 6 11 08 41 57,helpdesk@rsr.nl,ok,原地址,helpdesk@rsr.nl,0,send,
+G171,Zorg Outlet kampen,NL,1,,93,A,van os,https://zorgoutletkampen.nl,Vragen? bel ons 06 46 55 60 66,info@zorgoutletkampen.nl,catch_all,原地址(网关不可验证),info@zorgoutletkampen.nl,0,send_risky,
+G172,Freriks Aanmeetservice,NL,1,Zwijndrecht,88,B,alber;invacare;küschall,,06 - 14 66 42 60,freriks.info@gmail.com,ok,原地址,freriks.info@gmail.com,0,send,
+G173,Zorgoutletdebetue,NL,1,,88,A,van os;vermeiren,https://zorgoutletdebetue.com,+31-0223 754969 - Betue Hulpmiddelen & Toegankelijk,info@betue.nl,ok,待复检,info@betue.nl,0,send,12-24 复检转 ok
+G174,Groenen Mobiliteit,NL,1,Berkel,88,C,van os,https://groenenmobiliteit.nl,085 - 7735248,,no_email,,,0,manual,
+G175,Ouderzorgwinkel,NL,1,,88,A,van os,https://ouderzorgwinkel.nl,071 36 19 102,info@ouderzorgwinkel.nl,ok,待复检,info@ouderzorgwinkel.nl,0,send,12-24 复检转 ok
+G176,Scootmobielrijnmond,NL,1,Hendrik-Ido-Ambacht,88,C,van os,https://scootmobielrijnmond.nl,078 - 68 22 307,,no_email,,,0,manual,
+G177,Scootmobielaanhuis,NL,1,,88,A,van os,https://scootmobielaanhuis.nl,0181-850439,info@scootmobielaanhuis.nl,ok,原地址,info@scootmobielaanhuis.nl,0,send,
+G178,Uwzorgshop,NL,1,Tilburg,88,B,quickie;sterling;van os;vermeiren,https://uwzorgshop.nl,,info@uwzorgshop.nl,ok,原地址,info@uwzorgshop.nl,0,send,
+G179,De Scootmobiel Winkel,NL,1,Roosendaal,88,C,sterling;van os;vermeiren,https://descootmobielwinkel.nl,+31 (0)165 - 82 09 83,,no_email,,,0,manual,
+G180,Harm Takke Tweewielers,NL,1,Dinxperlo,88,B,van os,https://harmtakke.nl,,verkoop@harmtakke.nl,ok,待复检,verkoop@harmtakke.nl,0,send,12-24 复检转 ok
+G181,Rivacare.nl,NL,1,Ulft,88,B,van os,https://rivacare.nl,,info@rivacare.nl,catch_all,原地址(网关不可验证),info@rivacare.nl,0,send_risky,
+G182,Thuiszorgwinkel Nijkerk,NL,1,Nijkerk,88,C,van os,https://zuiverzorg.com,033 - 76 20 700,,no_email,,,0,manual,
+G183,Zorgpunt Hardenberg,NL,1,Hardenberg,88,B,van os;vermeiren,https://zorgpunthardenberg.nl,,info@zorgpunthardenberg.nl,catch_all,原地址(网关不可验证),info@zorgpunthardenberg.nl,0,send_risky,
+G184,Evers Medica,NL,1,Roermond,88,B,van os,https://eversmedica.nl,,info@eversmedica.nl,ok,原地址,info@eversmedica.nl,0,send,
+G185,Scootmobielvitaal,NL,1,Houten,88,C,pride;van os,http://scootmobielvitaal.nl,030 877 76 76,,no_email,,,0,manual,
+G186,Scootmobiel Veth,NL,1,Lelystad,88,C,pride;van os,http://scootmobielveth.nl,0320 - 416984,,no_email,,,0,manual,
+G187,TMP,NL,1,Sint Philipsland,88,B,van os,http://tmp-medical.com,,info@tmp-medical.com,ok,原地址,info@tmp-medical.com,0,send,
+G188,Condor Seniorwonen+,NL,1,Gieten,88,B,dhg;linido,,0592260592,info@seniorwonenplus.nl,unreachable,待复检,info@seniorwonenplus.nl,0,hold,
+G189,Bosma Installatie Sanitiem,NL,1,Beilen,88,B,dhg;linido,,0593522367,info@bosmainstallatie.nl,catch_all,原地址(网关不可验证),info@bosmainstallatie.nl,0,send_risky,
+G190,Concordia Keuken en Bad,NL,1,Meppel,88,B,dhg;linido,,0522276510,info@concordiakeukenenbad.nl,ok,原地址,info@concordiakeukenenbad.nl,0,send,
+G191,Technischburohoving,NL,1,Hoogeveen,88,B,dhg;linido,,0528262385,info@technischburohoving.nl,ok,原地址,info@technischburohoving.nl,0,send,
+G192,Jansenmeppink,NL,1,Dalen,88,B,dhg;linido,,0524551733,info@jansenmeppink.nl,unreachable,待复检,info@jansenmeppink.nl,0,hold,

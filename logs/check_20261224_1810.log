@@ -1,0 +1,25 @@
+== 拉取退信 ==
+收件箱近 3 天邮件数: 2
+本次新退信: 1 ｜累计: 27
+    1  ?
+被退收件人（去重）: 1
+   - info@scootmobielwinkelharen.nl
+
+== 今日状态 ==
+{
+ "checked_at": "2026-12-24T18:10:03",
+ "sent_total": 155,
+ "bounce_total": 27,
+ "bounce_rate": 0.174,
+ "pending_total": 94,
+ "pending_by_action": {
+  "hold": 29,
+  "manual": 12,
+  "send_risky": 43,
+  "send": 10
+ },
+ "followup_sent_total": 0,
+ "followup_pending": 101,
+ "failed_total": 0,
+ "last_send_at": "2026-12-24T18:01:56"
+}

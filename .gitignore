@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行期临时与断点文件
+*.tmp
+*.bak
+data/clean/SEND_PAUSE
+
+# Excel 临时锁文件
+~$*.xlsx
+~$*.csv

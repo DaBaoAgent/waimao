@@ -1,0 +1,301 @@
+{
+ "count": 27,
+ "items": [
+  {
+   "date": "2026-12-04 08:06",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "enquiries@obrienmobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：O'Brien Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-04 08:06:44 无法发送到 enquiries@obr",
+   "group_id": "G003"
+  },
+  {
+   "date": "2026-12-04 08:13",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "info@easymobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Easy Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-04 08:13:11 无法发送到 info@easymobilit",
+   "group_id": "G008"
+  },
+  {
+   "date": "",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "hayley@remtec-uk.com",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": "[https://products.office.com/en-us/CMSImages/Office365Logo_Orange.png?version=b8d100a9-0a8b-8e6a-88e1-ef488fee0470] Your message to hayley@remtec-uk.c",
+   "group_id": "G013"
+  },
+  {
+   "date": "2026-12-04 17:31",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "lfloyd@euromedical.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Euro Medical Products Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-04 17:31:59 无法发送到 lfloyd@e",
+   "group_id": "G017"
+  },
+  {
+   "date": "2026-12-04 17:37",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "totalmobility@tiscali.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Total Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-04 17:37:03 无法发送到 totalmobility@t",
+   "group_id": "G021"
+  },
+  {
+   "date": "2026-12-04 17:40",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "sun.mobility@fsmail.net",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Sun Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-04 17:40:36 无法发送到 sun.mobility@fsma",
+   "group_id": "G024"
+  },
+  {
+   "date": "2026-12-04 17:43",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "info@redlandhealthcare.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Redland Healthcare Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-04 17:43:04 无法发送到 info@redlan",
+   "group_id": "G026"
+  },
+  {
+   "date": "2026-12-07 17:42",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "john.davey@onerehab.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Action 2 Mobility — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 17:42:21 无法发送到 john.davey@onere",
+   "group_id": "G040"
+  },
+  {
+   "date": "2026-12-07 17:45",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "info@recare.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "判垃圾/策略",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Recare Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 17:45:59 无法发送到 info@recare.co.uk 退信原因 ",
+   "group_id": "G043"
+  },
+  {
+   "date": "",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "sales@bartrams.net",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "其他/未知",
+   "snippet": " ** Message blocked ** Your message to sales@bartrams.net has been blocked. See technical details below for more information. Learn more here: https:/",
+   "group_id": ""
+  },
+  {
+   "date": "2026-12-07 18:03",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "janice@a6mobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：A6 Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 18:03:04 无法发送到 janice@a6mobility.",
+   "group_id": "G057"
+  },
+  {
+   "date": "2026-12-07 18:03",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "marketharbrough@mobilityyourway.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Mobility Your Way Ltd - Market Harborough — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 18:03:4",
+   "group_id": "G058"
+  },
+  {
+   "date": "2026-12-07 17:37",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "sales@qualcaremedical.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Qualcare Medical Supplies Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 17:37:55 无法发送到 sale",
+   "group_id": "G036"
+  },
+  {
+   "date": "2026-12-07 17:41",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "jon@draftwheelchairs.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Draft Wheelchairs Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 17:41:29 无法发送到 jon@draftwhe",
+   "group_id": "G039"
+  },
+  {
+   "date": "2026-12-07 17:53",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "info@solentmobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Solent Mobility Centre — 4-wheel scooter for narrow UK pavements 时 间：2026-12-07 17:53:07 无法发送到 info@solent",
+   "group_id": "G049"
+  },
+  {
+   "date": "",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "assuredpurchasing2@outlook.com",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "邮箱已满",
+   "snippet": "Delivery has failed to these recipients or groups: assuredpurchasing2@outlook.com The recipient's mailbox is full and can't accept messages now. Pleas",
+   "group_id": ""
+  },
+  {
+   "date": "",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "andy.brown@medequip-uk.com",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": "[https://products.office.com/en-us/CMSImages/Office365Logo_Orange.png?version=b8d100a9-0a8b-8e6a-88e1-ef488fee0470] Your message to andy.brown@medequi",
+   "group_id": "G062"
+  },
+  {
+   "date": "2026-12-08 17:34",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "customercare@careoutlet.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Care Outlet Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:34:50 无法发送到 customercare@careo",
+   "group_id": "G064"
+  },
+  {
+   "date": "",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "sales@optimummobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": "Delivery has failed to these recipients or groups: sales@optimummobility.co.uk The email address you entered couldn't be found. Please check the recip",
+   "group_id": "G067"
+  },
+  {
+   "date": "2026-12-08 17:47",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "caroline.desjardines@blatchford.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "Mimecast 网关拦截",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Chas A Blatchford & Sons Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:47:54 无法发送到 carol",
+   "group_id": "G075"
+  },
+  {
+   "date": "2026-12-08 17:48",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "sarah.burt01@btinternet.com",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "判垃圾/策略",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：King's Lynn Mobility Centre — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:48:58 无法发送到 sarah.",
+   "group_id": "G076"
+  },
+  {
+   "date": "2026-12-08 17:54",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "sales@premiere-healthcare.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Premiere Healthcare Ltd Gloucester — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:54:23 无法发送到",
+   "group_id": "G081"
+  },
+  {
+   "date": "2026-12-08 17:55",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "charlie@abcmobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：ABC Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:55:09 无法发送到 charlie@abcmobili",
+   "group_id": "G082"
+  },
+  {
+   "date": "2026-12-08 17:58",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "ideasinaction@msn.com",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Ideas In Action (Midlands) Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:58:34 无法发送到 ide",
+   "group_id": "G085"
+  },
+  {
+   "date": "2026-12-08 18:02",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "protechmobility@hotmail.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Protec Mobility Ltd — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 18:02:12 无法发送到 protechmobilit",
+   "group_id": "G088"
+  },
+  {
+   "date": "2026-12-08 17:37",
+   "from": "PostMaster <postmaster@qq.com>",
+   "subject": "来自qq.com的退信",
+   "rcpt": "rich@oakhammobility.co.uk",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "550 地址不存在",
+   "snippet": " QQ邮箱退信 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题：Oakham Mobility Healthcare — 4-wheel scooter for narrow UK pavements 时 间：2026-12-08 17:37:39 无法发送到 rich@oa",
+   "group_id": "G066"
+  },
+  {
+   "date": "Thu, 24 Dec 2026 17:57:26 +0800 (CST)",
+   "from": "MAILER-DAEMON@chinaemail.cn",
+   "subject": "系统退信 (Undelivered Mail Returned to Sender)",
+   "rcpt": "info@scootmobielwinkelharen.nl",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "非常抱歉，您的邮件因以下原因不能被发送到info@scootmobielwinkelharen.nl。 host mx1.mijn.host[5.254.117.163] said: 550 The sending IP (168.235.104.48) is listed on https://spamrl.com as a source of phishing. (in reply to end of DATA command) 解",
+   "snippet": " 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题： Scootmobielwinkel-Haren — scootmobiel met 1,1 m draaicirkel, fabrieksprijs 时 间： 2026-12-24 17:57:09 无法发送到 info@scootmobielwinkelharen.nl 退信原因 非常抱歉，您的邮件因以下原因不能被发送到info@scootmobielwinkelharen.nl。 host mx1.mijn.host[5.254.117.163] said: 550 The sending IP (168.235.104.48) is listed on https://spamrl.com as a source of phishing. (in reply to end of DATA command) 解决方案 您可以与管理员联系(请附带错误报告)，以获得更多的帮助。 For further assistance, please send mail to postmaster. 此外，您还可以 点击这"
+  }
+ ]
+}

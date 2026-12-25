@@ -1,0 +1,19 @@
+== 拉取退信 ==
+收件箱近 3 天邮件数: 0
+本次新退信: 0 ｜累计: 26
+被退收件人（去重）: 0
+
+== 今日状态 ==
+{
+ "checked_at": "2026-12-19T18:10:03",
+ "sent_total": 125,
+ "bounce_total": 26,
+ "bounce_rate": 0.208,
+ "pending_total": 68,
+ "pending_by_action": {
+  "hold": 34,
+  "manual": 12,
+  "send_risky": 22
+ },
+ "latest_bounces": []
+}

@@ -1,0 +1,17 @@
+today_cap=15 planned=15 pending_total=171
+[1/15] sent G015 -> enquiries@meadowmobility.co.uk
+[2/15] sent G016 -> enquiries@kentmobility.co.uk
+[3/15] sent G017 -> lfloyd@euromedical.co.uk
+[4/15] sent G018 -> maplemobility@btconnect.com
+[5/15] sent G019 -> sales@easymobilityea.co.uk
+[6/15] sent G020 -> sales@clinicaresupplies.com
+[7/15] sent G021 -> totalmobility@tiscali.co.uk
+[8/15] sent G022 -> sales@able-aid.com
+[9/15] sent G023 -> info@countrylifestyles.co.uk
+[10/15] sent G024 -> sun.mobility@fsmail.net
+[11/15] sent G025 -> customer.service@gerald-simonds.co.uk
+[12/15] sent G026 -> info@redlandhealthcare.co.uk
+[13/15] sent G027 -> info@ability-plus.co.uk
+[14/15] sent G028 -> info@thewheelchairots.co.uk
+[15/15] sent G029 -> ryan@grxlife.com
+{"sent_now": 15, "failed": 0, "today_total": 30}

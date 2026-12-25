@@ -1,0 +1,30 @@
+{
+  "uk_raw": 344,
+  "uk_unique": 249,
+  "nl_invacare_nodes": 156,
+  "vanos_domains": 114,
+  "nl_vanos_sites": 65,
+  "nl_dhg_rows": 219,
+  "nl_unique": 184,
+  "picked_uk": 120,
+  "picked_nl": 80,
+  "xlsx": "ok",
+  "stats": {
+    "total": 200,
+    "GB": 120,
+    "NL": 80,
+    "with_email": 192,
+    "with_phone": 194,
+    "with_website": 193,
+    "tier_A": 181,
+    "tier_B": 13,
+    "tier_C": 6,
+    "email_rate": 96.0,
+    "sources": {
+      "dhcare_dealer_locator": 120,
+      "dhg_nl_dealers": 6,
+      "vanos_dealer_pages": 41,
+      "invacare_nl_dealerlocator": 33
+    }
+  }
+}

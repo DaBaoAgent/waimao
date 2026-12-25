@@ -1,0 +1,32 @@
+today_cap=30 planned=30 pending_total=35
+[1/30] sent G090 -> info@pearcebrosmobility.co.uk
+[2/30] sent G094 -> info@elitemobility.co.uk
+[3/30] sent G096 -> jane@beactivemobility.co.uk
+[4/30] sent G109 -> enquiries@seacroftmobility.com
+[5/30] sent G110 -> chris.pearson@disableaids.com
+[6/30] sent G112 -> web@midshiresgroup.co.uk
+[7/30] sent G113 -> info@wilmottmobility.co.uk
+[8/30] sent G114 -> enquiries@tpg-disableaids.co.uk
+[9/30] sent G117 -> wmo.tilburg@medipoint.nl
+[10/30] sent G120 -> info@wooncare.nl
+[11/30] sent G123 -> hallo@meneerkooi.nl
+[12/30] sent G125 -> info@doove.nl
+[13/30] sent G130 -> info@mhg.nl
+[14/30] sent G134 -> info@health2work.nl
+[15/30] sent G135 -> info@mobiliteitopmaat.com
+[16/30] sent G142 -> info@vandermarkzorghulpmiddelen.nl
+[17/30] sent G143 -> webshop@welzorg.nl
+[18/30] sent G144 -> info@diepeveenrevalidatie.nl
+[19/30] sent G146 -> info@comfortenwelzijn.nl
+[20/30] sent G150 -> info@scootme.nl
+[21/30] sent G151 -> info@roll-on.nl
+[22/30] sent G152 -> info@timmersmedicare.nl
+[23/30] sent G153 -> info@scootpallet.nl
+[24/30] sent G157 -> info@zorgwinkeldebus.nl
+[25/30] sent G159 -> info@medimpex.nl
+[26/30] sent G161 -> info@exello.nl
+[27/30] sent G166 -> info@zorgplazanoord.nl
+[28/30] sent G170 -> helpdesk@rsr.nl
+[29/30] sent G172 -> freriks.info@gmail.com
+[30/30] sent G177 -> info@scootmobielaanhuis.nl
+{"sent_now": 30, "failed": 0, "today_total": 30}

@@ -1,0 +1,32 @@
+today_cap=30 {"budget": 30, "primary_avail": 40, "followup_avail": 100, "risky_avail": 43, "followup_cap_left": 15, "risky_cap_left": 5, "planned": {"primary": 30, "followup": 0, "risky": 0}}
+[1/30] sent [primary] G097 -> sales@hcsuk.co.uk
+[2/30] sent [primary] G225 -> hello@activemob.co.uk
+[3/30] sent [primary] G227 -> sales@albionmobility.co.uk
+[4/30] sent [primary] G233 -> customerservice@completecareshop.co.uk
+[5/30] sent [primary] G236 -> customercare@nemobility.co.uk
+[6/30] sent [primary] G240 -> enquiries@independencemobility.co.uk
+[7/30] sent [primary] G242 -> sales@mooringsmediquip.com
+[8/30] sent [primary] G244 -> emma@taylormadewheelchairs.co.uk
+[9/30] sent [primary] G247 -> health@hickleys.com
+[10/30] sent [primary] G248 -> sales@newlynhealthcare.co.uk
+[11/30] sent [primary] G241 -> jp@maxwheelchairs.com
+[12/30] sent [primary] G119 -> info@weerheim.org
+[13/30] sent [primary] G127 -> info@pomrevalidatietechniek.nl
+[14/30] sent [primary] G133 -> info@mobiliteitencomfort.nl
+[15/30] sent [primary] G148 -> info@duurzaammobiel.info
+[16/30] sent [primary] G149 -> dave@mobiliteitensport.nl
+[17/30] sent [primary] G156 -> info@techzorg.nl
+[18/30] sent [primary] G163 -> info@scootmobielservicenijverdal.nl
+[19/30] sent [primary] G193 -> info-ob@dab-service.nl
+[20/30] sent [primary] G197 -> info@terheerdt.nl
+[21/30] sent [primary] G198 -> postmaster@winkelmolen-geenen.nl
+[22/30] sent [primary] G200 -> info@sunder-bromfietsen.nl
+[23/30] sent [primary] G202 -> mark@hoekstra-wheels.nl
+[24/30] sent [primary] G206 -> info@vinkmobiliteit.nl
+[25/30] sent [primary] G207 -> info@scootmobielwinkelharen.nl
+[26/30] sent [primary] G209 -> info@scootmobielenbrabant.nl
+[27/30] sent [primary] G212 -> info@bentautos.nl
+[28/30] sent [primary] G213 -> info@scootmobielactief.nl
+[29/30] sent [primary] G215 -> info@steenbergenmobiel.nl
+[30/30] sent [primary] G216 -> info@comforthulp.nl
+{"sent_now": 30, "failed": 0, "today_total": 30, "today_buckets": {"primary": 30, "followup": 0, "risky": 0}}

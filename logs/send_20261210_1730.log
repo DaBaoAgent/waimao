@@ -1,0 +1,7 @@
+today_cap=30 planned=5 pending_total=5
+[1/5] sent G178 -> info@uwzorgshop.nl
+[2/5] sent G184 -> info@eversmedica.nl
+[3/5] sent G187 -> info@tmp-medical.com
+[4/5] sent G190 -> info@concordiakeukenenbad.nl
+[5/5] sent G191 -> info@technischburohoving.nl
+{"sent_now": 5, "failed": 0, "today_total": 5}

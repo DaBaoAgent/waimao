@@ -1,0 +1,1748 @@
+{
+ "info@easymobility.co.uk": {
+  "email": "info@easymobility.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx00.ionos.co.uk",
+  "msg": "Requested action not taken: mailbox unavailable\nFor explanation visit https://postmaster.1und1.de/en/case?c=r1601&i=ip&v=218.4.106.202&r=1Mwzhj-1yOPon3K6l-015mB"
+ },
+ "sales@bartrams.net": {
+  "email": "sales@bartrams.net",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "smtp.google.com",
+  "msg": "2.1.5 OK d9443c01a7336-2f1b79aeb81si274509925ad.159 - gsmtp"
+ },
+ "info@recare.co.uk": {
+  "email": "info@recare.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx1.mtaroutes.com",
+  "msg": "Access denied - Invalid HELO name (See RFC5321 4.1.1.1)"
+ },
+ "info@invacare.com": {
+  "email": "info@invacare.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "invacare-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "hayley@remtec-uk.com": {
+  "email": "hayley@remtec-uk.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "remtecuk-com01e.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "andy.brown@medequip-uk.com": {
+  "email": "andy.brown@medequip-uk.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "medequipuk-com02b.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@kingslynnmobility.com": {
+  "email": "info@kingslynnmobility.com",
+  "status": "retry",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "optimum.mobility@btconnect.com": {
+  "email": "optimum.mobility@btconnect.com",
+  "status": "retry",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Server not connected"
+ },
+ "hello@premiere-healthcare.co.uk": {
+  "email": "hello@premiere-healthcare.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "premierehealthcare-co-uk02b.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "enquiries@obrienmobility.co.uk": {
+  "email": "enquiries@obrienmobility.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "smtp.europe.secureserver.net",
+  "msg": "5.1.0 <enquiries@obrienmobility.co.uk> Recipient not found.  <https://www.secureserver.net/help/fix-rejected-email-with-a-bounce-error-40685?pl_id=3153&prog_id="
+ },
+ "info@sunmobility.co.uk": {
+  "email": "info@sunmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx.sunmobility.co.uk.cust.a.hostedemail.com",
+  "msg": "2.1.5 Ok"
+ },
+ "sales@redlandmobility.co.uk": {
+  "email": "sales@redlandmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "redlandmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@primecomfort.co.uk": {
+  "email": "info@primecomfort.co.uk",
+  "status": "retry",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Server not connected"
+ },
+ "cs@solent-ltd.co.uk": {
+  "email": "cs@solent-ltd.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "solentltd-co-uk01e.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "hello@mobilityyourway.co.uk": {
+  "email": "hello@mobilityyourway.co.uk",
+  "status": "retry",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Server not connected"
+ },
+ "ideasinaction4@msn.com": {
+  "email": "ideasinaction4@msn.com",
+  "status": "retry",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Server not connected"
+ },
+ "aamobility@btconnect.com": {
+  "email": "aamobility@btconnect.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "btconnect-com.mail.eo.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@lifestyleandmobility.co.uk": {
+  "email": "info@lifestyleandmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "lifestyleandmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@1ststepmobility.com": {
+  "email": "info@1ststepmobility.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "1ststepmobility-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@mobilityforyou.co.uk": {
+  "email": "sales@mobilityforyou.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mobilityforyou-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "psimmonds@healthandcare.co.uk": {
+  "email": "psimmonds@healthandcare.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.healthandcare.co.uk",
+  "msg": "Accepted"
+ },
+ "lfloyd@euromedical.co.uk": {
+  "email": "lfloyd@euromedical.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "sales@provida-uk.com": {
+  "email": "sales@provida-uk.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "providauk-com01i.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@adaptlife.co.uk": {
+  "email": "info@adaptlife.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK d2e1a72fcca58-8e1bab11967si11854806b3a.242 - gsmtp"
+ },
+ "info@rightchoicemobility.com": {
+  "email": "info@rightchoicemobility.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.rightchoicemobility.com",
+  "msg": "Accepted"
+ },
+ "maplemobility@btconnect.com": {
+  "email": "maplemobility@btconnect.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "btconnect-com.mail.eo.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@clinicaresupplies.com": {
+  "email": "sales@clinicaresupplies.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "clinicaresupplies-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "enquiries@kentmobility.co.uk": {
+  "email": "enquiries@kentmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "kentmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sun.mobility@fsmail.net": {
+  "email": "sun.mobility@fsmail.net",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "sales@easymobilityea.co.uk": {
+  "email": "sales@easymobilityea.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mail1.wpkhosting.com",
+  "msg": "2.1.5 Ok"
+ },
+ "sales@bettermobility.co.uk": {
+  "email": "sales@bettermobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce1237d1d9asi21775138a12.188 - gsmtp"
+ },
+ "info@wheelfreedom.com": {
+  "email": "info@wheelfreedom.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mx.zoho.eu",
+  "msg": "2.1.5 Recipient <info@wheelfreedom.com> OK"
+ },
+ "info@thewheelchairots.co.uk": {
+  "email": "info@thewheelchairots.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "thewheelchairots-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@able-aid.com": {
+  "email": "sales@able-aid.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "ableaid-com01b.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "ryan@grxlife.com": {
+  "email": "ryan@grxlife.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "grxlife-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "customer.service@gerald-simonds.co.uk": {
+  "email": "customer.service@gerald-simonds.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "geraldsimonds-co-uk01e.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "cammobility@btconnect.com": {
+  "email": "cammobility@btconnect.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "btconnect-com.mail.eo.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@redlandhealthcare.co.uk": {
+  "email": "info@redlandhealthcare.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "info@southernmobilityservices.co.uk": {
+  "email": "info@southernmobilityservices.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "southernmobilityservices-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "enquiries@meadowmobility.co.uk": {
+  "email": "enquiries@meadowmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx01.ionos.co.uk",
+  "msg": "OK"
+ },
+ "info@countrylifestyles.co.uk": {
+  "email": "info@countrylifestyles.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mx.enmail.co",
+  "msg": "2.1.5 Ok"
+ },
+ "jkingston@live.co.uk": {
+  "email": "jkingston@live.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "eur.olc.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@w-p.co.uk": {
+  "email": "sales@w-p.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "wp-co-uk0c.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "admin@truemobility.co.uk": {
+  "email": "admin@truemobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK d2e1a72fcca58-8e270d4cb59si9354392b3a.107 - gsmtp"
+ },
+ "john.davey@onerehab.co.uk": {
+  "email": "john.davey@onerehab.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "beemobile@lineone.net": {
+  "email": "beemobile@lineone.net",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx002.tt.xion.oxcs.net",
+  "msg": "OK"
+ },
+ "totalmobility@tiscali.co.uk": {
+  "email": "totalmobility@tiscali.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx002.tt.xion.oxcs.net",
+  "msg": "5.5.1 Recipient rejected - OXSEU001_403 - https://postmaster-oxseu.vadesecure.com/inbound_error_codes/#_403"
+ },
+ "sales@winchestermobility.co.uk": {
+  "email": "sales@winchestermobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "winchestermobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "lynn@bartrams.net": {
+  "email": "lynn@bartrams.net",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "smtp.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce123470cbesi21022423a12.28 - gsmtp"
+ },
+ "info@cavendishhealthcare.co.uk": {
+  "email": "info@cavendishhealthcare.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "cavendishhealthcare-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "tmsmobility@btconnect.com": {
+  "email": "tmsmobility@btconnect.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "btconnect-com.mail.eo.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "lewismobility@gmail.com": {
+  "email": "lewismobility@gmail.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "gmail-smtp-in.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce123869b8dsi21710350a12.367 - gsmtp"
+ },
+ "folkestone@shmobility.co.uk": {
+  "email": "folkestone@shmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "shmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@cinqueportsmobility.com": {
+  "email": "info@cinqueportsmobility.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "cinqueportsmobility-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "wiltshiremobility@mail.com": {
+  "email": "wiltshiremobility@mail.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx01.mail.com",
+  "msg": "OK"
+ },
+ "info@ability-plus.co.uk": {
+  "email": "info@ability-plus.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@cpm2009.co.uk": {
+  "email": "info@cpm2009.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "cpm2009-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@epc-wheelchairs.co.uk": {
+  "email": "sales@epc-wheelchairs.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.fusemetrix.com",
+  "msg": "2.1.5 Ok"
+ },
+ "info@cotswoldmobility.co.uk": {
+  "email": "info@cotswoldmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "cotswoldmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "janice@a6mobility.co.uk": {
+  "email": "janice@a6mobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "info@ortomotion.com": {
+  "email": "info@ortomotion.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "ortomotion-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "jason@mobaids.co.uk": {
+  "email": "jason@mobaids.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mobaids-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@islandmobility.co.uk": {
+  "email": "info@islandmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "islandmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "steve@brecklandhygiene.com": {
+  "email": "steve@brecklandhygiene.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mx01.ionos.co.uk",
+  "msg": "OK"
+ },
+ "dean.greenwood@shelden-healthcare.co.uk": {
+  "email": "dean.greenwood@shelden-healthcare.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "sheldenhealthcare-co-uk01i.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@shiremobility.co.uk": {
+  "email": "info@shiremobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@mobilityandcomfort.co.uk": {
+  "email": "info@mobilityandcomfort.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Connection unexpectedly closed: timed out"
+ },
+ "info@wenmanhealthcare.co.uk": {
+  "email": "info@wenmanhealthcare.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "wenmanhealthcare-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "customercare@careoutlet.co.uk": {
+  "email": "customercare@careoutlet.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "marketharbrough@mobilityyourway.co.uk": {
+  "email": "marketharbrough@mobilityyourway.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "watson.cloudintellect.co.uk",
+  "msg": "5.1.1 Mailbox <marketharbrough@mobilityyourway.co.uk> does not exist"
+ },
+ "sales@assuredmobilityltd.co.uk": {
+  "email": "sales@assuredmobilityltd.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "smtp.secureserver.net",
+  "msg": "2.1.5 <sales@assuredmobilityltd.co.uk> recipient ok"
+ },
+ "poundbury@active-mobility.co.uk": {
+  "email": "poundbury@active-mobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce156d3aec1si7507108a12.168 - gsmtp"
+ },
+ "jon@draftwheelchairs.co.uk": {
+  "email": "jon@draftwheelchairs.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11002] getaddrinfo failed"
+ },
+ "mobilityservicesmids@blueyonder.co.uk": {
+  "email": "mobilityservicesmids@blueyonder.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx-10.eu-west.atmailcloud.com",
+  "msg": "Accepted"
+ },
+ "elizabeth.usher@my-indy.co.uk": {
+  "email": "elizabeth.usher@my-indy.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "myindy-co-uk0e.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@multicare.co.uk": {
+  "email": "info@multicare.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "entrap-02.hostns.io",
+  "msg": "2.1.5 Ok"
+ },
+ "sales@optimummobility.co.uk": {
+  "email": "sales@optimummobility.co.uk",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx10.myspamonline.com",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <sales@optimummobility.co.uk>. Please tr"
+ },
+ "info@dcmglos.co.uk": {
+  "email": "info@dcmglos.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "dcmglos-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@sethandsons.freeserve.co.uk": {
+  "email": "sales@sethandsons.freeserve.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11002] getaddrinfo failed"
+ },
+ "jeremy@dorsetnursing.co.uk": {
+  "email": "jeremy@dorsetnursing.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "dorsetnursing-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sarah.burt01@btinternet.com": {
+  "email": "sarah.burt01@btinternet.com",
+  "status": "unreachable",
+  "code": "",
+  "msg": "554 Message rejected for policy reasons (2.1.2.2) on 2026/12/08 10:29:55 GMT"
+ },
+ "simon@consolor.co.uk": {
+  "email": "simon@consolor.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "consolor-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "contact-jersey@mercurydistribution.com": {
+  "email": "contact-jersey@mercurydistribution.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "mercurydistribution-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "caroline.desjardines@blatchford.co.uk": {
+  "email": "caroline.desjardines@blatchford.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "eu-smtp-inbound-1.mimecast.com",
+  "msg": "Administrative prohibition - envelope blocked - https://community.mimecast.com/docs/DOC-1369#550 [QUEnrVfwPCO3rn6E401GPw.uk136]"
+ },
+ "sales@premiere-healthcare.co.uk": {
+  "email": "sales@premiere-healthcare.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "info@inspiremobility.co.uk": {
+  "email": "info@inspiremobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "sales@qualcaremedical.co.uk": {
+  "email": "sales@qualcaremedical.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "ideasinaction@msn.com": {
+  "email": "ideasinaction@msn.com",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "msn-com.olc.protection.outlook.com",
+  "msg": "5.5.0 Requested action not taken: mailbox unavailable (S2017062302). [MAD0EPF000008B2.eurprd04.prod.outlook.com 2026-12-08T10:29:53.749Z 08DF49CDEFEE99D9]"
+ },
+ "info@adaptiv-sports.co.uk": {
+  "email": "info@adaptiv-sports.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "smtp.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce14df80e1bsi10333681a12.249 - gsmtp"
+ },
+ "charlie@abcmobility.co.uk": {
+  "email": "charlie@abcmobility.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mail.abcmobility.co.uk",
+  "msg": "unknown user"
+ },
+ "rapidmobilitypoole@gmail.com": {
+  "email": "rapidmobilitypoole@gmail.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "gmail-smtp-in.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce1411859dbsi13329520a12.133 - gsmtp"
+ },
+ "enquiries@ammobility.co.uk": {
+  "email": "enquiries@ammobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "smtp.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce167eb4268si1614390a12.235 - gsmtp"
+ },
+ "protechmobility@hotmail.co.uk": {
+  "email": "protechmobility@hotmail.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "eur.olc.protection.outlook.com",
+  "msg": "5.5.0 Requested action not taken: mailbox unavailable (S2017062302). [AM1PEPF000C1AD5.eurprd02.prod.outlook.com 2026-12-08T10:29:55.663Z 08DF50C4826CB9CF]"
+ },
+ "sales@bromakin.co.uk": {
+  "email": "sales@bromakin.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "bromakin-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@pearcebrosmobility.co.uk": {
+  "email": "info@pearcebrosmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "pearcebrosmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@magbility.co.uk": {
+  "email": "sales@magbility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "sue@otstores.co.uk": {
+  "email": "sue@otstores.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "otstores-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@elitemobility.co.uk": {
+  "email": "info@elitemobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "elitemobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@hcsuk.co.uk": {
+  "email": "sales@hcsuk.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "sales@bin-to.co.uk": {
+  "email": "sales@bin-to.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "sales@midlandmobility.co.uk": {
+  "email": "sales@midlandmobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@solentmobility.co.uk": {
+  "email": "info@solentmobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@countrywide-mobility.co.uk": {
+  "email": "info@countrywide-mobility.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx1.krystal.uk",
+  "msg": "we do not accept mail from this address."
+ },
+ "anne@caremob.co.uk": {
+  "email": "anne@caremob.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "claire@caremattersnewark.co.uk": {
+  "email": "claire@caremattersnewark.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "mail@burtonpremiermobility.com": {
+  "email": "mail@burtonpremiermobility.com",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "jane@beactivemobility.co.uk": {
+  "email": "jane@beactivemobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1.emailsrvr.com",
+  "msg": "2.1.5 Ok"
+ },
+ "tsalmon@clarkandpartners.co.uk": {
+  "email": "tsalmon@clarkandpartners.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "admin@mikesmobility.co.uk": {
+  "email": "admin@mikesmobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "sally@nopacmidlands.co.uk": {
+  "email": "sally@nopacmidlands.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11002] getaddrinfo failed"
+ },
+ "karensma@btconnect.com": {
+  "email": "karensma@btconnect.com",
+  "status": "unreachable",
+  "code": "",
+  "msg": "503 5.5.2 Need mail command [MA3PEPF00000409.eurprd04.prod.outlook.com 2026-12-08T10:40:57.020Z 08DF4B9C5AD9CB11]"
+ },
+ "sales@irm-bristol.co.uk": {
+  "email": "sales@irm-bristol.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1-eu1.ppe-hosted.com",
+  "msg": "2.1.5 Ok"
+ },
+ "quinton@pharmacy.murrays.co.uk": {
+  "email": "quinton@pharmacy.murrays.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"
+ },
+ "sroe@specialorthotic.com": {
+  "email": "sroe@specialorthotic.com",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "enquiries@seacroftmobility.com": {
+  "email": "enquiries@seacroftmobility.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "seacroftmobility-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "web@midshiresgroup.co.uk": {
+  "email": "web@midshiresgroup.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx01.ionos.co.uk",
+  "msg": "OK"
+ },
+ "info@invictusactive.com": {
+  "email": "info@invictusactive.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mx10.antispam.mailspamprotection.com",
+  "msg": "Accepted"
+ },
+ "enquiries@tpg-disableaids.co.uk": {
+  "email": "enquiries@tpg-disableaids.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "tpgdisableaids-co-uk0i.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "chris.pearson@disableaids.com": {
+  "email": "chris.pearson@disableaids.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "hsscan.hostingsystems.co.uk",
+  "msg": "Accepted"
+ },
+ "springhillmobility@talktalk.net": {
+  "email": "springhillmobility@talktalk.net",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx002.tt.xion.oxcs.net",
+  "msg": "5.5.1 Recipient rejected - OXSEU001_403 - https://postmaster-oxseu.vadesecure.com/inbound_error_codes/#_403"
+ },
+ "info@wilmottmobility.co.uk": {
+  "email": "info@wilmottmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx.yandex.net",
+  "msg": "2.1.5 <info@wilmottmobility.co.uk> recipient ok 1796725809-8UOwR4YWpOs0-717oqiX3"
+ },
+ "info@zorgshopheiloo.nl": {
+  "email": "info@zorgshopheiloo.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "zorgshopheiloo-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@mtmobiliteit.nl": {
+  "email": "info@mtmobiliteit.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mtmobiliteit-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@basketballexperience.nl": {
+  "email": "info@basketballexperience.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "basketballexperience-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "capitolbilston@onebillinternet.co.uk": {
+  "email": "capitolbilston@onebillinternet.co.uk",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx-10.eu-west.atmailcloud.com",
+  "msg": "5.1.1 capitolbilston@onebillinternet.co.uk recipient rejected"
+ },
+ "info@wooncare.nl": {
+  "email": "info@wooncare.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "wooncare-nl.s-v1.mx.microsoft",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "wmo.tilburg@medipoint.nl": {
+  "email": "wmo.tilburg@medipoint.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "medipoint-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "wmovestigingalmelo@kerstenhulpmiddelen.nl": {
+  "email": "wmovestigingalmelo@kerstenhulpmiddelen.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "probe_blocked: 550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErro"
+ },
+ "hallo@meneerkooi.nl": {
+  "email": "hallo@meneerkooi.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "meneerkooi-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "verkoop@vegro.info": {
+  "email": "verkoop@vegro.info",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx.spamexperts.com",
+  "msg": "we do not accept mail from this address."
+ },
+ "reacties@doubleperformance.nl": {
+  "email": "reacties@doubleperformance.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "doubleperformance-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@doove.nl": {
+  "email": "info@doove.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "doove-nl.s-v1.mx.microsoft",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "rich@oakhammobility.co.uk": {
+  "email": "rich@oakhammobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@pomrevalidatietechniek.nl": {
+  "email": "info@pomrevalidatietechniek.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx.spamexperts.com",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@pomrevalidatietechniek.nl>. Please"
+ },
+ "info@mhg.nl": {
+  "email": "info@mhg.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mhg-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@health2work.nl": {
+  "email": "info@health2work.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "health2work-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "jan@bodysmobility.com": {
+  "email": "jan@bodysmobility.com",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info.revalidatie@medireva.nl": {
+  "email": "info.revalidatie@medireva.nl",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
+  "msg": "5.7.4 XGEMAIL_0006 Command rejected : The rejection of the message occurred due to a mismatch in TLS versions between the configured TLS version is Preferred TL"
+ },
+ "info@mobiliteitencomfort.nl": {
+  "email": "info@mobiliteitencomfort.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Connection unexpectedly closed: timed out"
+ },
+ "info@scootmobielplezier.nl": {
+  "email": "info@scootmobielplezier.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11002] getaddrinfo failed"
+ },
+ "info@mobiliteitopmaat.com": {
+  "email": "info@mobiliteitopmaat.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "mobiliteitopmaat-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@mobility-you.nl": {
+  "email": "info@mobility-you.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK d2e1a72fcca58-8df93f71282si20541992b3a.137 - gsmtp"
+ },
+ "info@rolstoelservice.nl": {
+  "email": "info@rolstoelservice.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "554 5.7.1 <info@rolstoelservice.nl>: Relay access denied"
+ },
+ "info@weerheim.org": {
+  "email": "info@weerheim.org",
+  "status": "deferred",
+  "code": "450",
+  "mx": "spamrelay.zxcs.nl",
+  "msg": "4.7.1 <info@weerheim.org>: Recipient address rejected: Service is unavailable (try later)"
+ },
+ "info@jeremiasse.nl": {
+  "email": "info@jeremiasse.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "jeremiasse-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@vandermarkzorghulpmiddelen.nl": {
+  "email": "info@vandermarkzorghulpmiddelen.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "vandermarkzorghulpmiddelen-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "webshop@welzorg.nl": {
+  "email": "webshop@welzorg.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "welzorg-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@stuurmansport.nl": {
+  "email": "info@stuurmansport.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "stuurmansport-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@diepeveenrevalidatie.nl": {
+  "email": "info@diepeveenrevalidatie.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx.mailprotect.be",
+  "msg": "2.1.5 Ok"
+ },
+ "info@stylemobility.co.uk": {
+  "email": "info@stylemobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@comfortenwelzijn.nl": {
+  "email": "info@comfortenwelzijn.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "comfortenwelzijn-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@scootme.nl": {
+  "email": "info@scootme.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "scootme-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@duurzaammobiel.info": {
+  "email": "info@duurzaammobiel.info",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx.spamexperts.com",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@duurzaammobiel.info>. Please try l"
+ },
+ "info@roll-on.nl": {
+  "email": "info@roll-on.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "rollon-nl01b.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@timmersmedicare.nl": {
+  "email": "info@timmersmedicare.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "timmersmedicare-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@scootmobielpolanen.nl": {
+  "email": "info@scootmobielpolanen.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "failover.heplatform.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@scootmobielpolanen.nl>. Please try"
+ },
+ "info@scootpallet.nl": {
+  "email": "info@scootpallet.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK d9443c01a7336-2f1b795d30esi266575105ad.98 - gsmtp"
+ },
+ "info@scoot2be.nl": {
+  "email": "info@scoot2be.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "scoot2be-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@combicomfort.nl": {
+  "email": "info@combicomfort.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mail.combicomfort.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@combicomfort.nl>. Please try later"
+ },
+ "info@scootmobiel-comfortabel.nl": {
+  "email": "info@scootmobiel-comfortabel.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "scootmobiel-comfortabel.nl",
+  "msg": "2.1.5 Ok"
+ },
+ "info@medimpex.nl": {
+  "email": "info@medimpex.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "medimpex-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@mobiliteitserviceharskamp.nl": {
+  "email": "info@mobiliteitserviceharskamp.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mobiliteitserviceharskamp-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@zorgwinkeldebus.nl": {
+  "email": "info@zorgwinkeldebus.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.zorgwinkeldebus.nl",
+  "msg": "Accepted"
+ },
+ "info@thuismobiel.nl": {
+  "email": "info@thuismobiel.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "thuismobiel-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@exello.nl": {
+  "email": "info@exello.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "exello-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "dave@mobiliteitensport.nl": {
+  "email": "dave@mobiliteitensport.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx1.webhost.company",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <dave@mobiliteitensport.nl>. Please try "
+ },
+ "info@orthocor.nl": {
+  "email": "info@orthocor.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "orthocor.nl",
+  "msg": "2.1.5 Ok"
+ },
+ "info@degraafmobiliteit.nl": {
+  "email": "info@degraafmobiliteit.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "degraafmobiliteit-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@dewelzijnwinkel.nl": {
+  "email": "info@dewelzijnwinkel.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "dewelzijnwinkel-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@de-zorgwinkel.nl": {
+  "email": "info@de-zorgwinkel.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "554 5.7.1 <1361098634@qq.com>: Sender address rejected: Too much SPAM"
+ },
+ "info@medi-plus.nl": {
+  "email": "info@medi-plus.nl",
+  "status": "deferred",
+  "code": "454",
+  "mx": "smtp1.byte.nl",
+  "msg": "4.7.1 <info@medi-plus.nl>: Relay access denied"
+ },
+ "info@goedmobiel.nl": {
+  "email": "info@goedmobiel.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@zorgplazanoord.nl": {
+  "email": "info@zorgplazanoord.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "zorgplazanoord-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@dezorgoutlet.nl": {
+  "email": "info@dezorgoutlet.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "dezorgoutlet-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@scootmobielservicenijverdal.nl": {
+  "email": "info@scootmobielservicenijverdal.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "scootmobielservicenijverdal.nl",
+  "msg": "Temporarily unable to process your email. Please try again later."
+ },
+ "helpdesk@rsr.nl": {
+  "email": "helpdesk@rsr.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "rsr-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@mobi-care.nl": {
+  "email": "info@mobi-care.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mobicare-nl01b.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "freriks.info@gmail.com": {
+  "email": "freriks.info@gmail.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "gmail-smtp-in.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce15aec3c50si5941805a12.349 - gsmtp"
+ },
+ "info@zorgoutletkampen.nl": {
+  "email": "info@zorgoutletkampen.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "zorgoutletkampen.nl",
+  "msg": "2.1.5 Ok"
+ },
+ "info@scogo.nl": {
+  "email": "info@scogo.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "filter.spamcluster.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@scogo.nl>. Please try later."
+ },
+ "info@zorgpunthardenberg.nl": {
+  "email": "info@zorgpunthardenberg.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "zorgpunthardenberg-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@uwzorgshop.nl": {
+  "email": "info@uwzorgshop.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.uwzorgshop.nl",
+  "msg": "Accepted"
+ },
+ "info@seniorwonenplus.nl": {
+  "email": "info@seniorwonenplus.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "info@rivacare.nl": {
+  "email": "info@rivacare.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "rivacare.nl",
+  "msg": "2.1.5 Ok"
+ },
+ "info@scootmobielaanhuis.nl": {
+  "email": "info@scootmobielaanhuis.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1.vevida.com",
+  "msg": "2.1.5 Ok"
+ },
+ "info@tmp-medical.com": {
+  "email": "info@tmp-medical.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "smtpin.rzone.de",
+  "msg": "2.1.5 Recipient ok: <info@tmp-medical.com>"
+ },
+ "info@techzorg.nl": {
+  "email": "info@techzorg.nl",
+  "status": "deferred",
+  "code": "450",
+  "mx": "spamrelay.zxcs.nl",
+  "msg": "4.7.1 <info@techzorg.nl>: Recipient address rejected: Service is unavailable (try later)"
+ },
+ "info@jansenmeppink.nl": {
+  "email": "info@jansenmeppink.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "gaierror: [Errno 11001] getaddrinfo failed"
+ },
+ "info@betue.nl": {
+  "email": "info@betue.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "fallback.yourfilter.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@betue.nl>. Please try later."
+ },
+ "info@eversmedica.nl": {
+  "email": "info@eversmedica.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "eversmedica-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@bosmainstallatie.nl": {
+  "email": "info@bosmainstallatie.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "bosmainstallatie-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "verkoop@harmtakke.nl": {
+  "email": "verkoop@harmtakke.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "fallback.yourfilter.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <verkoop@harmtakke.nl>. Please try later"
+ },
+ "info@concordiakeukenenbad.nl": {
+  "email": "info@concordiakeukenenbad.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "concordiakeukenenbad-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@technischburohoving.nl": {
+  "email": "info@technischburohoving.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "technischburohoving-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@ouderzorgwinkel.nl": {
+  "email": "info@ouderzorgwinkel.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Connection unexpectedly closed: timed out"
+ },
+ "info@kymcoenjoy.nl": {
+  "email": "info@kymcoenjoy.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "554 denied. 5.7.1 Domain Blocked due to SPAM"
+ },
+ "sales@remtec-uk.com": {
+  "email": "sales@remtec-uk.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "remtecuk-com01e.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "cs@aspire2.co.uk": {
+  "email": "cs@aspire2.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspire2-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@aspire2.co.uk": {
+  "email": "sales@aspire2.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspire2-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@oakhammobility.co.uk": {
+  "email": "sales@oakhammobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@terheerdt.nl": {
+  "email": "info@terheerdt.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.terheerdt.nl",
+  "msg": "2.1.5 <info@terheerdt.nl>... Recipient ok"
+ },
+ "info@zorgcomfortsalland.nl": {
+  "email": "info@zorgcomfortsalland.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "zorgcomfortsalland-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@sunder-bromfietsen.nl": {
+  "email": "info@sunder-bromfietsen.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "sunderbromfietsen-nl01e.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info-ob@dab-service.nl": {
+  "email": "info-ob@dab-service.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx2.mijnhostingpartner.nl",
+  "msg": "OK <info-ob@dab-service.nl> Recipient ok"
+ },
+ "info@scootmobiel-service-nederland.nl": {
+  "email": "info@scootmobiel-service-nederland.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx1.samofficedns.com",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@scootmobiel-service-nederland.com>"
+ },
+ "info@mobivit.nl": {
+  "email": "info@mobivit.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx.spamexperts.com",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@mobivit.nl>. Please try later."
+ },
+ "info@beumer-de-jong.nl": {
+  "email": "info@beumer-de-jong.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "beumerdejong-nl01ec.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "mark@hoekstra-wheels.nl": {
+  "email": "mark@hoekstra-wheels.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx4.mailpod13-cph3.g1i.hostnet.nl",
+  "msg": "2.1.5 Ok"
+ },
+ "postmaster@winkelmolen-geenen.nl": {
+  "email": "postmaster@winkelmolen-geenen.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1.mijn.host",
+  "msg": "Accepted"
+ },
+ "robert@autohelmons.nl": {
+  "email": "robert@autohelmons.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "autohelmons-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@brommobielzevenaar.nl": {
+  "email": "info@brommobielzevenaar.nl",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "info@scootmobielwinkelharen.nl": {
+  "email": "info@scootmobielwinkelharen.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx1.mijn.host",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@scootmobielwinkelharen.nl>. Please"
+ },
+ "contact@vermeulenbikes.nl": {
+  "email": "contact@vermeulenbikes.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "primary.yourfilter.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <contact@vermeulenbikes.nl>. Please try "
+ },
+ "info@em-m.nl": {
+  "email": "info@em-m.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "primary.yourfilter.nl",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@em-m.nl>. Please try later."
+ },
+ "info@vinkmobiliteit.nl": {
+  "email": "info@vinkmobiliteit.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.vinkmobiliteit.nl",
+  "msg": "Accepted"
+ },
+ "mustafafiliz@hotmail.nl": {
+  "email": "mustafafiliz@hotmail.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "hotmail-nl.b-v1.mx.microsoft",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@max-vitaal.nl": {
+  "email": "info@max-vitaal.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "maxvitaal-nl0i.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@scootmobielactief.nl": {
+  "email": "info@scootmobielactief.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mail.scootmobielactief.nl",
+  "msg": "Accepted"
+ },
+ "info@bentautos.nl": {
+  "email": "info@bentautos.nl",
+  "status": "deferred",
+  "code": "451",
+  "mx": "mx10.onlinemailscanner.com",
+  "msg": "218.4.106.202 is not yet authorized to deliver mail from\n<1361098634@qq.com> to <info@bentautos.nl>. Please try later."
+ },
+ "info@comforthulp.nl": {
+  "email": "info@comforthulp.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1-forward-antagonist-nl.pub.mailpod13-cph3.one.com",
+  "msg": "2.1.5 Ok"
+ },
+ "nijmegen@scootmobielspecialist.nl": {
+  "email": "nijmegen@scootmobielspecialist.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "scootmobielspecialist.nl",
+  "msg": "Accepted"
+ },
+ "info@scootmobielenbrabant.nl": {
+  "email": "info@scootmobielenbrabant.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1.mijndomein.nl",
+  "msg": "2.1.5 Ok"
+ },
+ "info@pottweewielers.nl": {
+  "email": "info@pottweewielers.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "pottweewielers-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@scootmobiel-totaal.nl": {
+  "email": "info@scootmobiel-totaal.nl",
+  "status": "user_unknown",
+  "code": "550",
+  "mx": "mail.scootmobiel-totaal.nl",
+  "msg": "Email blocked by 11r3jx69pcm9tj40z5lnufnnp.srbl.malware.expert (127.0.0.2)"
+ },
+ "crediteuren@waaijenberg.com": {
+  "email": "crediteuren@waaijenberg.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "waaijenberg-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@steenbergenmobiel.nl": {
+  "email": "info@steenbergenmobiel.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx.transip.email",
+  "msg": "2.1.5 OK"
+ },
+ "info@mobiliteitswereld.com": {
+  "email": "info@mobiliteitswereld.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "mobiliteitswereld-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@lukassentweewielers.nl": {
+  "email": "info@lukassentweewielers.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "lukassentweewielers-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@antiloop.nl": {
+  "email": "info@antiloop.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "antiloop-nl.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@scootmobile4all.nl": {
+  "email": "info@scootmobile4all.nl",
+  "status": "deferred",
+  "code": "450",
+  "mx": "filter01.mail.infrapod.nl",
+  "msg": "4.7.25 Client host rejected: cannot find your hostname, [218.4.106.202]"
+ },
+ "hello@activemob.co.uk": {
+  "email": "hello@activemob.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "activemob-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@albionmobility.co.uk": {
+  "email": "sales@albionmobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "albionmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "factuur@zhon.nl": {
+  "email": "factuur@zhon.nl",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mail.protonmail.ch",
+  "msg": "2.1.5 Ok"
+ },
+ "info@blackmoremobility.co.uk": {
+  "email": "info@blackmoremobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "smtp.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce41d0b5f04si26272622a12.169 - gsmtp"
+ },
+ "hello@advance-mobility.co.uk": {
+  "email": "hello@advance-mobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "cs@clearwellmobility.co.uk": {
+  "email": "cs@clearwellmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "clearwellmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "receptie@autoterriet.nl": {
+  "email": "receptie@autoterriet.nl",
+  "status": "ok",
+  "code": "250",
+  "mx": "eu1-smtp-mx2.titanhq.com",
+  "msg": "2.1.5 Ok"
+ },
+ "customerservice@completecareshop.co.uk": {
+  "email": "customerservice@completecareshop.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "completecareshop-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@clinicalmobilitysolutions.co.uk": {
+  "email": "info@clinicalmobilitysolutions.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mail1.wpkhosting.com",
+  "msg": "2.1.5 Ok"
+ },
+ "sales@altonaids.co.uk": {
+  "email": "sales@altonaids.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "TimeoutError: timed out"
+ },
+ "sales@blueskymobility.co.uk": {
+  "email": "sales@blueskymobility.co.uk",
+  "status": "unreachable",
+  "code": "",
+  "msg": "SMTPServerDisconnected: Connection unexpectedly closed: timed out"
+ },
+ "info@easylivingmobility.co.uk": {
+  "email": "info@easylivingmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "easylivingmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "customercare@nemobility.co.uk": {
+  "email": "customercare@nemobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "nemobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "enquiries@fastaidproducts.com": {
+  "email": "enquiries@fastaidproducts.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "fastaidproducts-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "enquiries@independencemobility.co.uk": {
+  "email": "enquiries@independencemobility.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "independencemobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "hello@uniquemobility.co.uk": {
+  "email": "hello@uniquemobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "uniquemobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "enquiries@horizonmobility.com": {
+  "email": "enquiries@horizonmobility.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mx10.antispam.mailspamprotection.com",
+  "msg": "Accepted"
+ },
+ "jp@maxwheelchairs.com": {
+  "email": "jp@maxwheelchairs.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK d2e1a72fcca58-8f2462e7c41si29675518b3a.73 - gsmtp"
+ },
+ "info@beyondmobility.co.uk": {
+  "email": "info@beyondmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce41d0d6118si25194176a12.238 - gsmtp"
+ },
+ "sales@offroadmobility.com": {
+  "email": "sales@offroadmobility.com",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "mx10.antispam.mailspamprotection.com",
+  "msg": "Accepted"
+ },
+ "emma@taylormadewheelchairs.co.uk": {
+  "email": "emma@taylormadewheelchairs.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "aspmx.l.google.com",
+  "msg": "2.1.5 OK 41be03b00d2f7-ce41cf953bbsi24111781a12.99 - gsmtp"
+ },
+ "alex@arbmobility.co.uk": {
+  "email": "alex@arbmobility.co.uk",
+  "status": "catch_all",
+  "code": "250",
+  "mx": "arbmobility-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "info@contour886.co.uk": {
+  "email": "info@contour886.co.uk",
+  "status": "deferred",
+  "code": "450",
+  "mx": "mx1.dnsmadeeasy.com",
+  "msg": "4.7.25 Client host rejected: cannot find your hostname, [218.4.106.202]"
+ },
+ "info@scoot.nu": {
+  "email": "info@scoot.nu",
+  "status": "unreachable",
+  "code": "",
+  "msg": "554 5.7.1 <1361098634@qq.com>: Sender address rejected: Too much SPAM"
+ },
+ "health@hickleys.com": {
+  "email": "health@hickleys.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "hickleys-com.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@newlynhealthcare.co.uk": {
+  "email": "sales@newlynhealthcare.co.uk",
+  "status": "ok",
+  "code": "250",
+  "mx": "newlynhealthcare-co-uk.mail.protection.outlook.com",
+  "msg": "2.1.5 Recipient OK"
+ },
+ "sales@mooringsmediquip.com": {
+  "email": "sales@mooringsmediquip.com",
+  "status": "ok",
+  "code": "250",
+  "mx": "mx1-eu1.ppe-hosted.com",
+  "msg": "2.1.5 Ok"
+ }
+}

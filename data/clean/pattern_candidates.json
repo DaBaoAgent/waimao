@@ -1,0 +1,220 @@
+[
+ {
+  "domain": "careoutlet.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "euromedical.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "premiere-healthcare.co.uk",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "info@premiere-healthcare.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "office@premiere-healthcare.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "hello@premiere-healthcare.co.uk",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "medequip-uk.com",
+  "status": "catchall",
+  "hits": []
+ },
+ {
+  "domain": "tiscali.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "onerehab.co.uk",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "info@onerehab.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "sales@onerehab.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "office@onerehab.co.uk",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "draftwheelchairs.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "obrienmobility.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "recare.co.uk",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "service@recare.co.uk",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "a6mobility.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "mobilityyourway.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "hotmail.co.uk",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "info@hotmail.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "sales@hotmail.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "enquiries@hotmail.co.uk",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "optimummobility.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "btinternet.com",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "easymobility.co.uk",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "service@easymobility.co.uk",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "bartrams.net",
+  "status": "catchall",
+  "hits": []
+ },
+ {
+  "domain": "msn.com",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "info@msn.com",
+    "status": "ok"
+   },
+   {
+    "email": "sales@msn.com",
+    "status": "ok"
+   },
+   {
+    "email": "office@msn.com",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "redlandhealthcare.co.uk",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "sales@redlandhealthcare.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "admin@redlandhealthcare.co.uk",
+    "status": "ok"
+   },
+   {
+    "email": "accounts@redlandhealthcare.co.uk",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "solentmobility.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "abcmobility.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "oakhammobility.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "remtec-uk.com",
+  "status": "catchall",
+  "hits": []
+ },
+ {
+  "domain": "qualcaremedical.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "outlook.com",
+  "status": "scanned",
+  "hits": [
+   {
+    "email": "info@outlook.com",
+    "status": "ok"
+   },
+   {
+    "email": "sales@outlook.com",
+    "status": "ok"
+   },
+   {
+    "email": "enquiries@outlook.com",
+    "status": "ok"
+   }
+  ]
+ },
+ {
+  "domain": "blatchford.co.uk",
+  "status": "scanned",
+  "hits": []
+ },
+ {
+  "domain": "fsmail.net",
+  "status": "scanned",
+  "hits": []
+ }
+]
