@@ -1,0 +1,22 @@
+today_cap=30 {"budget": 30, "primary_avail": 0, "followup_avail": 70, "risky_avail": 35, "followup_cap_left": 15, "risky_cap_left": 5, "planned": {"primary": 0, "followup": 15, "risky": 5}}
+[1/20] sent [followup] G041 -> info@cavendishhealthcare.co.uk
+[2/20] sent [followup] G042 -> sales@winchestermobility.co.uk
+[3/20] sent [followup] G044 -> lynn@bartrams.net
+[4/20] sent [followup] G045 -> tmsmobility@btconnect.com
+[5/20] sent [followup] G046 -> info@cinqueportsmobility.com
+[6/20] sent [followup] G047 -> lewismobility@gmail.com
+[7/20] sent [followup] G048 -> folkestone@shmobility.co.uk
+[8/20] sent [followup] G050 -> wiltshiremobility@mail.com
+[9/20] sent [followup] G051 -> info@cpm2009.co.uk
+[10/20] sent [followup] G052 -> info@cotswoldmobility.co.uk
+[11/20] sent [followup] G053 -> info@ortomotion.com
+[12/20] sent [followup] G054 -> steve@brecklandhygiene.com
+[13/20] sent [followup] G055 -> jason@mobaids.co.uk
+[14/20] sent [followup] G056 -> info@islandmobility.co.uk
+[15/20] sent [followup] G059 -> dean.greenwood@shelden-healthcare.co.uk
+[16/20] sent [risky] G245 -> alex@arbmobility.co.uk
+[17/20] sent [risky] G246 -> info@beyondmobility.co.uk
+[18/20] sent [risky] G115 -> info@zorgshopheiloo.nl
+[19/20] sent [risky] G116 -> info@basketballexperience.nl
+[20/20] sent [risky] G118 -> info@mtmobiliteit.nl
+{"sent_now": 20, "failed": 0, "today_total": 20, "today_buckets": {"primary": 0, "followup": 15, "risky": 5}}

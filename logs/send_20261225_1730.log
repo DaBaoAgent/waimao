@@ -1,0 +1,32 @@
+today_cap=30 {"budget": 30, "primary_avail": 10, "followup_avail": 100, "risky_avail": 43, "followup_cap_left": 15, "risky_cap_left": 5, "planned": {"primary": 10, "followup": 15, "risky": 5}}
+[1/30] sent [primary] G217 -> info@pottweewielers.nl
+[2/30] sent [primary] G219 -> info@waaijenberg.com
+[3/30] sent [primary] G221 -> info@autoterriet.nl
+[4/30] sent [primary] G222 -> info@mobiliteitswereld.com
+[5/30] sent [primary] G208 -> info@em-m.nl
+[6/30] sent [primary] G173 -> info@betue.nl
+[7/30] sent [primary] G175 -> info@ouderzorgwinkel.nl
+[8/30] sent [primary] G180 -> verkoop@harmtakke.nl
+[9/30] sent [primary] G203 -> nijmegen@scootmobielspecialist.nl
+[10/30] sent [primary] G210 -> mustafafiliz@hotmail.nl
+[11/30] sent [followup] G001 -> psimmonds@healthandcare.co.uk
+[12/30] sent [followup] G002 -> info@1ststepmobility.com
+[13/30] sent [followup] G004 -> info@rightchoicemobility.com
+[14/30] sent [followup] G005 -> info@adaptlife.co.uk
+[15/30] sent [followup] G006 -> aamobility@btconnect.com
+[16/30] sent [followup] G007 -> info@wheelfreedom.com
+[17/30] sent [followup] G009 -> sales@epc-wheelchairs.co.uk
+[18/30] sent [followup] G010 -> sales@mobilityforyou.co.uk
+[19/30] sent [followup] G011 -> info@lifestyleandmobility.co.uk
+[20/30] sent [followup] G012 -> sales@provida-uk.com
+[21/30] sent [followup] G014 -> sales@bettermobility.co.uk
+[22/30] sent [followup] G015 -> enquiries@meadowmobility.co.uk
+[23/30] sent [followup] G016 -> enquiries@kentmobility.co.uk
+[24/30] sent [followup] G018 -> maplemobility@btconnect.com
+[25/30] sent [followup] G019 -> sales@easymobilityea.co.uk
+[26/30] sent [risky] G093 -> sue@otstores.co.uk
+[27/30] sent [risky] G105 -> info@invictusactive.com
+[28/30] sent [risky] G229 -> info@blackmoremobility.co.uk
+[29/30] sent [risky] G231 -> cs@clearwellmobility.co.uk
+[30/30] sent [risky] G232 -> info@clinicalmobilitysolutions.co.uk
+{"sent_now": 30, "failed": 0, "today_total": 30, "today_buckets": {"primary": 10, "followup": 15, "risky": 5}}

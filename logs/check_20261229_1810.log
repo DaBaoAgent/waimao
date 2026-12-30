@@ -1,0 +1,24 @@
+== 拉取退信 ==
+收件箱近 3 天邮件数: 2
+本次新退信: 1 ｜累计: 30
+    1  ?
+被退收件人（去重）: 1
+   - sales@bartrams.net
+
+== 今日状态 ==
+{
+ "checked_at": "2026-12-29T18:10:03",
+ "sent_total": 180,
+ "bounce_total": 30,
+ "bounce_rate": 0.167,
+ "pending_total": 69,
+ "pending_by_action": {
+  "hold": 27,
+  "manual": 12,
+  "send_risky": 30
+ },
+ "followup_sent_total": 45,
+ "followup_pending": 56,
+ "failed_total": 0,
+ "last_send_at": "2026-12-29T17:51:35"
+}

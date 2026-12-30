@@ -1,17 +1,16 @@
 {
- "checked_at": "2026-12-25T09:26:24",
- "sent_total": 155,
- "bounce_total": 27,
- "bounce_rate": 0.174,
- "pending_total": 94,
+ "checked_at": "2026-12-29T18:10:03",
+ "sent_total": 180,
+ "bounce_total": 30,
+ "bounce_rate": 0.167,
+ "pending_total": 69,
  "pending_by_action": {
-  "hold": 29,
+  "hold": 27,
   "manual": 12,
-  "send_risky": 43,
-  "send": 10
+  "send_risky": 30
  },
- "followup_sent_total": 0,
- "followup_pending": 101,
+ "followup_sent_total": 45,
+ "followup_pending": 56,
  "failed_total": 0,
- "last_send_at": "2026-12-24T18:01:56"
+ "last_send_at": "2026-12-29T17:51:35"
 }
