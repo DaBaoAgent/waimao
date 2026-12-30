@@ -8,6 +8,10 @@ __pycache__/
 *.bak
 data/clean/SEND_PAUSE
 
+# 运行日志与周报产物（日志只留磁盘不入库；周报随数据周快照提交）
+logs/
+data/clean/weekly_report.md
+
 # Excel 临时锁文件
 ~$*.xlsx
 ~$*.csv
