@@ -12,6 +12,10 @@ data/clean/SEND_PAUSE
 logs/
 data/clean/weekly_report.md
 
+# SQLite 镜像读模型（由 state_to_sqlite.py 从 JSON/CSV 重建，不入库）
+data/clean/waimao_state.db
+data/clean/waimao_state.db.tmp
+
 # Excel 临时锁文件
 ~$*.xlsx
 ~$*.csv
