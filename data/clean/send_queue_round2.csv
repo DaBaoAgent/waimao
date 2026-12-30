@@ -65,7 +65,7 @@ G063,Wenman Healthcare,GB,1,Warwick,100,A,invacare,http://www.wenmanhealthcare.c
 G064,Care Outlet Ltd,GB,1,Rugby,100,A,invacare,https://careoutlet.co.uk/,0800 112 3377,customercare@careoutlet.co.uk,unreachable,待复检,customercare@careoutlet.co.uk,1,hold,退信，待换渠道
 G065,Active Mobility Ltd Dorchester,GB,2,Avon;Dorchester,100,A,invacare,http://www.active-mobility.co.uk,+44 1305 213 141,poundbury@active-mobility.co.uk,catch_all,原地址,poundbury@active-mobility.co.uk,0,send_risky,
 G066,Oakham Mobility Healthcare,GB,1,Rutland,100,A,invacare,https://www.oakhammobility.co.uk/,+44 1572 759 176,sales@aspire2.co.uk,catch_all,官网搜索(网关不可验证),rich@oakhammobility.co.uk,1,send_risky,换地址：官网搜索(网关不可验证)
-G067,Optimum Mobility Ltd,GB,1,Malmesbury,100,A,invacare,http://www.optimummobility.co.uk/,+44 1666 840 060,sales@optimummobility.co.uk,deferred,待复检,sales@optimummobility.co.uk,1,hold,退信，待换渠道
+G067,Optimum Mobility Ltd,GB,1,Malmesbury,100,A,invacare,http://www.optimummobility.co.uk/,+44 1666 840 060,sales@optimummobility.co.uk,catch_all,待复检,sales@optimummobility.co.uk,1,send_risky,退信，待换渠道；12-28 复检转 catch_all
 G068,Mobility Services Midlands,GB,3,Coldfield;Kidderminster;Leicester,100,A,invacare,http://www.mobilityserviceskidderminster.com/,+44 1562 743 660,mobilityservicesmids@blueyonder.co.uk,ok,原地址,mobilityservicesmids@blueyonder.co.uk,0,send,
 G069,Multicare Ltd,GB,1,Coventry,100,A,invacare,https://www.multicaremedical.co.uk/,+44 2476 472 600,info@multicare.co.uk,catch_all,原地址,info@multicare.co.uk,0,send_risky,
 G070,Midland Mobility Limited,GB,1,Coventry,100,A,invacare,http://www.midlandmobility.co.uk/,+44 2476 471 124,sales@midlandmobility.co.uk,unreachable,待复检,sales@midlandmobility.co.uk,0,hold,
@@ -130,7 +130,7 @@ G128,Rolstoel Service Nijmegen (RSN),NL,1,Wijchen,100,A,alber;invacare;küschall
 G129,Scootmobiel Plezier,NL,1,Giessenburg,100,A,alber;invacare;küschall,http://www.scootmobielplezier.nl,0184 - 65 49 27,info@scootmobielplezier.nl,unreachable,待复检,info@scootmobielplezier.nl,0,hold,
 G130,MHG,NL,1,Dordrecht,100,A,alber;invacare;küschall,https://www.mhg.nl/,078 - 618 66 88,info@mhg.nl,ok,原地址,info@mhg.nl,0,send,
 G131,GOEDmobiel,NL,1,Ede,100,A,alber;invacare;küschall,http://www.goedmobiel.nl,0318 - 69 04 71,info@goedmobiel.nl,unreachable,待复检,info@goedmobiel.nl,0,hold,
-G132,Scootmobiel Polanen,NL,1,Zoetermeer,100,A,alber;invacare;küschall,http://www.scootmobielpolanen.nl,079 - 737 02 45,info@scootmobielpolanen.nl,deferred,待复检,info@scootmobielpolanen.nl,0,hold,
+G132,Scootmobiel Polanen,NL,1,Zoetermeer,100,A,alber;invacare;küschall,http://www.scootmobielpolanen.nl,079 - 737 02 45,info@scootmobielpolanen.nl,catch_all,待复检,info@scootmobielpolanen.nl,0,send_risky,12-28 复检转 catch_all
 G133,Mobiliteit & Comfort,NL,1,Etten-Leur,100,A,alber;invacare;küschall;van os,http://www.mobiliteitencomfort.nl/,076 - 508 99 39,info@mobiliteitencomfort.nl,ok,待复检,info@mobiliteitencomfort.nl,0,send,12-24 复检转 ok
 G134,Health2Work,NL,1,Surhuisterveen,100,A,alber;invacare;küschall,https://www.health2work.nl/,088 - 240 00 60,info@health2work.nl,ok,原地址,info@health2work.nl,0,send,
 G135,Mobiliteit op Maat,NL,1,Waalwijk,100,A,alber;invacare;küschall,http://www.mobiliteitopmaat.nl/,0416 - 560 160,info@mobiliteitopmaat.com,ok,原地址,info@mobiliteitopmaat.com,0,send,
@@ -165,7 +165,7 @@ G163,Scootmobiel Service Nijverdal,NL,1,Nijverdal,100,A,pride;van os,https://sco
 G164,De Welzijnwinkel,NL,1,Sneek,100,A,van os,https://dewelzijnwinkel.nl,0515 - 240 240,info@dewelzijnwinkel.nl,catch_all,原地址(网关不可验证),info@dewelzijnwinkel.nl,0,send_risky,
 G165,Kymco EnJoy,NL,1,Hardenberg,100,A,van os,https://kymcoenjoy.nl,0523 234575,info@kymcoenjoy.nl,unreachable,待复检,info@kymcoenjoy.nl,0,hold,
 G166,Zorgplaza Roden,NL,1,Roden,100,A,van os,https://zorgplazanoord.nl,050-7370340,info@zorgplazanoord.nl,ok,原地址,info@zorgplazanoord.nl,0,send,
-G167,Scogo,NL,1,Venlo,100,A,van os,https://scogo.nl,088-2012222,info@scogo.nl,deferred,待复检,info@scogo.nl,0,hold,
+G167,Scogo,NL,1,Venlo,100,A,van os,https://scogo.nl,088-2012222,info@scogo.nl,catch_all,待复检,info@scogo.nl,0,send_risky,12-28 复检转 catch_all
 G168,De Zorgoutlet,NL,1,Almere,100,A,van os,https://dezorgoutlet.nl,036-525 87 41,info@dezorgoutlet.nl,catch_all,原地址(网关不可验证),info@dezorgoutlet.nl,0,send_risky,
 G169,Mobi Care Stadskanaal,NL,1,Stadskanaal,100,A,van os,http://mobi-care.nl,0599-822 922,info@mobi-care.nl,catch_all,原地址(网关不可验证),info@mobi-care.nl,0,send_risky,
 G170,RSR,NL,1,Raamsdonksveer,100,A,sunrise;van os,http://rsr.nl,+31 6 11 08 41 57,helpdesk@rsr.nl,ok,原地址,helpdesk@rsr.nl,0,send,

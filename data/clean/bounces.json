@@ -1,5 +1,5 @@
 {
- "count": 27,
+ "count": 30,
  "items": [
   {
    "date": "2026-12-04 08:06",
@@ -296,6 +296,36 @@
    "diag": "",
    "reason": "非常抱歉，您的邮件因以下原因不能被发送到info@scootmobielwinkelharen.nl。 host mx1.mijn.host[5.254.117.163] said: 550 The sending IP (168.235.104.48) is listed on https://spamrl.com as a source of phishing. (in reply to end of DATA command) 解",
    "snippet": " 很抱歉您发送的邮件被退回，以下是该邮件的相关信息： 被退回邮件 主 题： Scootmobielwinkel-Haren — scootmobiel met 1,1 m draaicirkel, fabrieksprijs 时 间： 2026-12-24 17:57:09 无法发送到 info@scootmobielwinkelharen.nl 退信原因 非常抱歉，您的邮件因以下原因不能被发送到info@scootmobielwinkelharen.nl。 host mx1.mijn.host[5.254.117.163] said: 550 The sending IP (168.235.104.48) is listed on https://spamrl.com as a source of phishing. (in reply to end of DATA command) 解决方案 您可以与管理员联系(请附带错误报告)，以获得更多的帮助。 For further assistance, please send mail to postmaster. 此外，您还可以 点击这"
+  },
+  {
+   "date": "Fri, 25 Dec 2026 09:58:34 +0000",
+   "from": "<postmaster@WpkHosting3.local>",
+   "subject": "Undeliverable: Re: Easy Mobility Services Ltd Chelmsford — 4-wheel scooter for narrow UK pavements",
+   "rcpt": "sales@easymobilityea.co.uk",
+   "orig_subject": "",
+   "diag": "No, score=-1.19 tagged_above=-999 required=5",
+   "reason": "",
+   "snippet": "Delivery has failed to these recipients or groups: sales@easymobilityea.co.uk The email address you entered couldn't be found. Please check the recipient's email address and try to resend the message. If the problem continues, please contact your email admin. Diagnostic information for administrators: Generating server: EX2K19MBS05.WpkHosting3.local sales@easymobilityea.co.uk Remote Server returned '550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient not found by SMTP address lookup' Original m"
+  },
+  {
+   "date": "Fri, 25 Dec 2026 09:59:51 +0000",
+   "from": "<postmaster@otstores.co.uk>",
+   "subject": "Undeliverable: OTS Ltd (OT Stores) — 4-wheel scooter for narrow UK pavements",
+   "rcpt": "sue@otstores.co.uk",
+   "orig_subject": "",
+   "diag": "550 5.1.10",
+   "reason": "",
+   "snippet": "[https://products.office.com/en-us/CMSImages/Office365Logo_Orange.png?version=b8d100a9-0a8b-8e6a-88e1-ef488fee0470] Your message to sue@otstores.co.uk couldn't be delivered. sue wasn't found at otstores.co.uk. xiang.chen Office 365 sue Action Required Recipient Unknown To address How to Fix It The address may be misspelled or may not exist. Try one or more of the following: * Send the message again following these steps: In Outlook, open this non-delivery report (NDR) and choose Send Again from "
+  },
+  {
+   "date": "Tue, 29 Dec 2026 01:32:57 -0800 (PST)",
+   "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+   "subject": "Delivery Status Notification (Failure)",
+   "rcpt": "sales@bartrams.net",
+   "orig_subject": "",
+   "diag": "",
+   "reason": "",
+   "snippet": " ** Message blocked ** Your message to sales@bartrams.net has been blocked. See technical details below for more information. Learn more here: https://support.google.com/a/answer/172179 The response from the recipient enterprise administrator was: The user or domain that you are sending to (or from) has a policy that prohibited the mail that you sent. Please contact your domain administrator for further details. For more information, go to https://support.google.com/a/answer/172179 Message block"
   }
  ]
 }

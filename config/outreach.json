@@ -50,7 +50,10 @@
     "send_risky_default": false,
     "risky_daily_cap": 5,
     "followup_daily_cap": 15,
-    "followup_after_days": 7
+    "followup_after_days": 7,
+    "followup2_daily_cap": 10,
+    "followup2_after_days": 7,
+    "ab_variants": ["A", "B"]
   },
   "notes": [
     "2026-12-08 切到企业域 unqcare.com（佳康顺官网域），SMTP s406k.chinaemail.cn:465 SSL 实测可用；SPF 已配，DMARC p=none",

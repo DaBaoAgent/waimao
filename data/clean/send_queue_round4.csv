@@ -1,0 +1,82 @@
+﻿group_id,group_name,country,branches,cities,icp_score,tier,brands,website,phone,email,email_status,email_source,prev_email,bounced_before,action,note
+G296,AAT (GB) Ltd,GB,1,,86,A,,https://www.aatgb.com/,01978821875,sales@aatgb.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G317,AWM Ltd,GB,1,,86,A,,https://www.awmlimited.co.uk/,01284701222,sales@awmlimited.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G285,Able2 UK Ltd,GB,1,,86,A,,https://www.able2.uk/,01254619000,orders@able2.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G277,Able2 Wear,GB,1,,86,A,,https://able2wear.co.uk/,01417753738,customersupport@able2wear.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G252,Ableworld (UK) Ltd,GB,1,,86,A,,https://www.ableworld.co.uk/,01270627111,marketingenquiries@ableworld.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G327,Access Needs,GB,1,,86,A,,http://www.portableramps.co.uk/,02838398877,sales@accessneeds.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G289,Adapt Ability Limited,GB,1,,86,A,,https://myadaptability.co.uk/,0203 289 4939,contact@myadaptability.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G283,Aidapt Bathrooms Ltd,GB,1,,86,A,,https://www.aidapt.co.uk/,01744745020,sales@aidapt.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G281,All Terrain Wheelchairs Ltd,GB,1,,86,A,,https://allterrainwheelchairs.co.uk/,01952 471255,info@allterrainwheelchairs.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G275,Allardyce Healthcare Ltd,GB,1,,86,A,,https://www.allardycehealthcare.co.uk/,01382773600,sales@allardyce.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G272,Ambre-stone Ltd and Intre-stone Ltd,GB,1,,86,A,,https://ambrestone.co.uk/,01522 420091,enquiries@ambrestone.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G321,Arden Care Supplies Ltd,GB,1,,86,A,,https://www.ardencaresupplies.com/,01274947003,info@ardencaresupplies.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G301,Automotive Group,GB,1,,86,A,,https://automotivegroup.co.uk/,01912628090,info@automotivegroup.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G291,Bayliss Mobility,GB,1,,86,A,mobility,https://baylissmobility.co.uk/,01377258217,enq@baylissmobility.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G256,Beamer Ltd,GB,1,,86,A,,http://www.tramper.co.uk/,01794884766,sarah@tramper.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G300,Brook Miller Mobility Ltd,GB,1,,86,A,mobility,http://www.brookmiller.com/,01442376645,office@brookmiller.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G280,Brotherwood Automobility Ltd,GB,1,,86,A,mobility,https://www.brotherwood.com/,01935872603,enquiries@brotherwood.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G268,Bush Hill Bowls,GB,1,,86,A,,https://www.bushhillbowls.co.uk/,020 8362 1780,sales@bushhillbowls.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G249,CareCo Ltd,GB,1,,86,A,careco,https://www.careco.co.uk/,0333 015 5000,sales@careco.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G265,Chunc Posture & Mobility,GB,1,,86,A,mobility,https://chunc.com/,01432377512,info@chunc.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G324,Crelling Harnesses for the Disabled Ltd,GB,1,,86,A,,https://www.crelling.com/,01253852298,info@crelling.com,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G305,Cyclone Mobility,GB,1,,86,A,mobility,https://www.cyclonemobility.com/,08001804850,info@cyclonemobility.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G292,DSL Mobility Ltd,GB,1,,86,A,mobility,https://www.dslmobility.co.uk/,01978351926,dslmobility@btconnect.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G269,Designability,GB,1,,86,A,,http://www.designability.org.uk/,01225824103,wizzybugadmin@designability.org.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G314,Direct Mobility Hire,GB,1,,86,A,mobility,http://directmobility.co.uk/,02083707888,office@directmobility.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G257,Discount Mobility Plus Ltd,GB,1,,86,A,mobility,https://www.mobilityscootersplus.com/,01572720699,info@mobilityscootersplus.com,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G271,ENdynamics Ltd,GB,1,,86,A,,https://endynamics.co.uk/,03334441034,mail@endynamics.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G310,Elite Healthcare Ltd,GB,1,,86,A,,https://www.elitehealthcareltd.co.uk/,01942245886,info@elitehealthcareltd.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G284,Essential Aids (essentialaids.com) Ltd,GB,1,,86,A,,https://www.essentialaids.com/,01273 719889,customerservice@essentialaids.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G307,Fenetic Wellbeing,GB,1,,86,A,,https://www.feneticwellbeing.com/,08005677618,sales@feneticwellbeing.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G253,First Choice Mobility Ltd,GB,1,,86,A,mobility,https://www.firstchoicemobility.com/,01843292136,sales@firstchoicemobility.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G316,Glanmor,GB,1,,86,A,,http://www.glanmor.co.uk/,01792642868,sales@glanmor.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G254,Glebe Healthcare and Mobility,GB,1,,86,A,mobility,https://glebehealthcare.co.uk/,01666860140,enquiries@glebehealthcare.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G259,Great British Mobility Ltd,GB,1,,86,A,mobility,https://greatbritishmobility.co.uk/,01617110711,info@greatbritishmobility.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G255,Green Power Trading UK Ltd,GB,1,,86,A,mobility,https://www.mobilitypower.co.uk/,01134900379,greenp130@gmail.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G264,HWB Mobility,GB,1,,86,A,mobility,https://hwbmobility.co.uk/,08009330389,info@hwbmobility.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G320,Harvest Healthcare Ltd,GB,1,,86,A,,https://harvesthealthcare.co.uk/,01709377172,enquiries@harvesthealthcare.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G313,Hospital Direct Ltd,GB,1,,86,A,,https://www.hospitaldirect.co.uk/,01588640144,sales@hospitaldirectinternational.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G261,John Preston Healthcare,GB,1,,86,A,,https://www.johnpreston.co.uk/,02892677077,enquiries@johnpreston.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G315,Karma Mobility Ltd,GB,1,,86,A,mobility,http://karmamobility.co.uk/,08456303436,info@karmamobility.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G299,Lewis Reed (Wheelchair Accessible Vehicles) Ltd,GB,1,,86,A,,https://www.lewisreedgroup.co.uk/,01513435360,sales@lewisreedgroup.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G294,Loopwheels,GB,1,,86,A,,https://loopwheels.com/,01623 860909,info@loopwheels.com,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G267,MEYRA UK LTD,GB,1,,86,A,meyra,https://www.meyra.com/,01709283424,muk.info@meyragroup.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G328,Marsden Weighing Group Ltd,GB,1,,86,A,,http://www.marsden-weighing.co.uk/,01709364296,sales@marsdengroup.co.uk,deferred,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（deferred）
+G323,Medipost (UK) Ltd,GB,1,,86,A,,http://www.medipost.co.uk/,01305760750,info@medipost.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G308,Medoris Care,GB,1,,86,A,,https://medoris.co.uk/,03332079515,sales@medoris.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G304,Millercare Ltd,GB,1,,86,A,,https://www.millercare.co.uk/,01254357303,web@millercare.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G303,MobiQuip Ltd,GB,1,,86,A,,https://mobiquip.co.uk/,01664400126,enquiries@mobiquip.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G297,Mobility Products 4 U,GB,1,,86,A,mobility,https://www.mobilityproducts4u.org/,01492548102,office@mobilityproducts4u.org,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G266,Mobility Shop,GB,1,,86,A,mobility,https://www.mobilityshop.co.uk/,0800 0855 595,hello@mobilityshop.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G258,Mobility Smart,GB,1,,86,A,mobility,https://www.mobilitysmart.co.uk/,08458688612,sales@mobilitysmart.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G293,Mobility World Ltd,GB,1,,86,A,mobility,https://www.mobilityworld.co.uk/,08432084444,enq@mobilityworld.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G251,MobilityCo,GB,1,,86,A,mobility,https://www.mobilityco.co.uk/,03334443160,info@mobilityco.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G325,Motus Medical,GB,1,,86,A,,https://www.motusmedical.co.uk/,08007999810,sales@motusmedical.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G298,Murrays Medical UK,GB,1,,86,A,,https://murraysmedical.co.uk/,01384429700,uk.service@murraysmedical.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G276,Only Lifts Ltd,GB,1,,86,A,,https://www.onlylifts.com/,01424733767,dlf@onlylifts.com,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G286,Optivus,GB,1,,86,A,,https://www.optivus.uk/,07891 077250,info@optivus.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G263,Orange Badge Mobility,GB,1,,86,A,mobility,https://orangebadge.co.uk/,03442161616,info@orangebadge.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G274,Performance Health,GB,1,,86,A,,https://www.performancehealth.co.uk/,03448730035,ukmedicalsales@performancehealth.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G319,Permobil Ltd,GB,1,,86,A,permobil,http://www.permobil.com/,01484722888,info@permobil.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G318,Portaramp UK Ltd,GB,1,,86,A,,https://www.portaramp.co.uk/,01953681799,admin@portaramp.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G322,Poshchair Medical Ltd,GB,1,,86,A,,http://www.poshchair.co.uk/,02380435666,info@poshchair.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G270,Quingo - Exclusive UK Distributor - AMC Ltd,GB,1,,86,A,quingo,https://www.quingoscooters.com/,01582 430888,ccm@amc.uk.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G309,RGK Wheelchairs,GB,1,,86,A,,https://rgkwheelchairs.com/,01543670077,info@rgklife.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G282,Rednewt,GB,1,,86,A,,https://terraform.fr/,07530979765,info@red-newt.com,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G306,Rollz Mobility UK,GB,1,,86,A,mobility,https://www.rollz.com/,0333 207 2080,info@rollzmobility.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G273,Roma Medical Aids Ltd,GB,1,,86,A,,https://romamedical.co.uk/,01656674488,sales@romamedical.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G278,Seenin Ltd,GB,1,,86,A,,https://seenin.co.uk/,01434634457,info@seenin.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
+G326,Shine International Ltd,GB,1,,86,A,,https://shineinternational.co.uk/,01733391900,mail@shineinternational.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G250,SmartScooters,GB,1,,86,A,,http://smartscooters.co.uk/,"01582413718,(01582)413718",info@smarttechstore.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G329,Spokz,GB,1,,86,A,,https://www.spokz.co.uk/,01543899317,info@spokz.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G288,SunTech UK Ltd (t/a eFOLDi),GB,1,,86,A,,https://efoldi.com/,0800 999 8123,hello@efoldi.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G260,TGA Mobility Ltd,GB,1,,86,A,mobility;tga,https://www.tgamobility.co.uk/,01787882244,sales@tgamobility.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G312,TechMobility,GB,1,,86,A,mobility,http://www.techmobilityuk.com/,01206791313,phil@techmobilityuk.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G279,The Active Hands Co Ltd,GB,1,,86,A,,https://www.activehands.com/,01564702255,info@activehands.com,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G311,Thorpe Mill Ltd,GB,1,,86,A,,https://www.thorpemill.co.uk/,01535682630,sales@thorpemill.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G287,Tzora Active Systems,GB,1,,86,A,,https://www.tzora.co.uk/,01836 576 440,uk@tzora.shop,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G262,UKS Mobility.com,GB,1,,86,A,mobility,https://www.uksmobility.co.uk/,01619694011,orders@uksmobility.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G302,WavMob,GB,1,,86,A,,https://www.wavmob.co.uk/,02392 245570,sales@wavmob.co.uk,ok,livingmadeeasy_uk,,0,send,round4 新源：livingmadeeasy_uk（ok）
+G295,WheelAir,GB,1,,86,A,,https://wheelair.co.uk/,01414320425,info@wheelair.co.uk,unreachable,livingmadeeasy_uk,,0,hold,round4 新源：livingmadeeasy_uk（unreachable）
+G290,Your Essential Shop,GB,1,,86,A,,https://www.youressentialshop.co.uk/,07585802405,sam@youressentialshop.co.uk,catch_all,livingmadeeasy_uk,,0,send_risky,round4 新源：livingmadeeasy_uk（catch_all）
