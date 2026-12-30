@@ -1,0 +1,64 @@
+{
+ "seen": {
+  "<CAPg10+hJHnfKzztMjscubiVrYZCEvSOKPSz2oA4FJoWaY-MBhQ@mail.gmail.com>": {
+   "at": "2026-12-30T09:06:39",
+   "class": "auto_reply",
+   "group_id": "G014"
+  },
+  "<PAXPR07MB889284E4A235500A32ACFA62C325A@PAXPR07MB8892.eurprd07.prod.outlook.com>": {
+   "at": "2026-12-30T09:06:40",
+   "class": "opt_out",
+   "group_id": "G217"
+  },
+  "<CAKssaqDwtGjx0=EdO8E8zja3ecSOcrA=Ts2C21bcjyOTjxNLYw@mail.gmail.com>": {
+   "at": "2026-12-30T09:06:40",
+   "class": "auto_reply",
+   "group_id": "G246"
+  }
+ },
+ "items": [
+  {
+   "mid": "<CAPg10+hJHnfKzztMjscubiVrYZCEvSOKPSz2oA4FJoWaY-MBhQ@mail.gmail.com>",
+   "date": "Fri, 25 Dec 2026 01:53:14 -0800",
+   "from": "\"Sales Team\" <sales@bettermobility.co.uk>",
+   "email": "sales@bettermobility.co.uk",
+   "subject": "Holiday Hours Re: Better Mobility — 4-wheel scooter for narrow UK pavements",
+   "group_id": "G014",
+   "stage": "sent",
+   "class": "auto_reply",
+   "needs_human": false,
+   "snippet": "<div dir=\"ltr\">Thank you for contacting us. <div>We are now closed from the 23rd of December to the 4th of January for the holidays. <div><br></div><div>This email account will be periodically monitored for any urgent inquiries and a member of staff will try their best to respond at the soonest oppo",
+   "handled_at": "2026-12-30T09:06:39",
+   "action": "auto_reply recorded"
+  },
+  {
+   "mid": "<PAXPR07MB889284E4A235500A32ACFA62C325A@PAXPR07MB8892.eurprd07.prod.outlook.com>",
+   "date": "Fri, 25 Dec 2026 10:13:08 +0000",
+   "from": "Pot tweewielers <info@pottweewielers.nl>",
+   "email": "info@pottweewielers.nl",
+   "subject": "Re: Pot Tweewielers — scootmobiel met 1,1 m draaicirkel, fabrieksprijs",
+   "group_id": "G217",
+   "stage": "sent",
+   "class": "opt_out",
+   "needs_human": false,
+   "snippet": "Stop Met vriendelijke groet René Pot Pot tweewielers Blankenburg 9 7481 DX Haaksbergen 053 57 221 98",
+   "handled_at": "2026-12-30T09:06:40",
+   "action": "opt_out already on file"
+  },
+  {
+   "mid": "<CAKssaqDwtGjx0=EdO8E8zja3ecSOcrA=Ts2C21bcjyOTjxNLYw@mail.gmail.com>",
+   "date": "Tue, 29 Dec 2026 01:48:09 -0800",
+   "from": "\"Lindsey Topping\" <info@beyondmobility.co.uk>",
+   "email": "info@beyondmobility.co.uk",
+   "subject": "Out of Office Re: Beyond Mobility — 4-wheel scooter for narrow UK pavements",
+   "group_id": "G246",
+   "stage": "sent",
+   "class": "auto_reply",
+   "needs_human": false,
+   "snippet": "<div dir=\"ltr\">Hi,<div><br></div><div>Thanks for contacting Beyond Mobility - our offices are currently closed for the festive period.</div><div><br></div><div>Emails will be checked sporadically for anything urgent however most queries will be responded to when we return on January 4th.</div><div><",
+   "handled_at": "2026-12-30T09:06:40",
+   "action": "auto_reply recorded"
+  }
+ ],
+ "updated_at": "2026-12-30T09:06:40"
+}

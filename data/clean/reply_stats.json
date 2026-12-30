@@ -1,0 +1,17 @@
+{
+ "variants": {
+  "A": {
+   "sent": 180,
+   "bounced": 27,
+   "replied": 1,
+   "opt_out": 1,
+   "reply_rate": 0.0056,
+   "bounce_rate": 0.15,
+   "opt_out_rate": 0.0056
+  }
+ },
+ "sent_total": 180,
+ "followup1_total": 45,
+ "followup2_total": 0,
+ "opt_out_total": 1
+}

@@ -1,21 +1,25 @@
 """按队列发送（unqcare 企业邮箱 SMTP），带每日上限、随机间隔与状态续跑。
 
-三轮编排（同一个每日总额度 daily_cap 内）：
-  1) primary  ：新名单首封（各轮 send_queue_round*.csv 里 action=send 且已验证 ok）
+四段编排（同一个每日总额度 daily_cap=30 内，优先级 primary > followup > followup2 > risky）：
+  1) primary  ：新名单首封（各轮 send_queue_round*.csv 里 action=send 且已验证 ok），
+                按 group_id 稳定分组 A/B 两版主题与开头（见 outreach_text.render）
   2) followup ：首封发出 ≥followup_after_days 天、未退信未回复的组，发第二封跟进（render_followup）
                 每日上限 limits.followup_daily_cap，每组只跟进一次
-  3) risky    ：catch-all 网关地址小批试水（action=send_risky），每日上限 limits.risky_daily_cap
+  3) followup2：followup 发出 ≥followup2_after_days 天、未退信未回复的组，发第三封（render_followup2，只邀约不报价）
+                每日上限 limits.followup2_daily_cap，每组只发一次
+  4) risky    ：catch-all 网关地址小批试水（action=send_risky），每日上限 limits.risky_daily_cap
 
 用法：
   python workers\send_mail.py --dry-run            # 只看今天计划，不发
   python workers\send_mail.py --dry-run --limit 3  # 只看前 3 封全文
   python workers\send_mail.py                      # 发今日批次（计划任务 17:30 调用）
   python workers\send_mail.py --test-to a@b.com    # 发一封首封模板测试信
-状态：data\clean\send_state.json（重跑不会重复发；退订可手工标 opt_out）
+状态：data\clean\send_state.json（重跑不会重复发；opt_out 由 reply_scan 自动写入，也可手工标）
 """
 
 import argparse
 import csv
+import hashlib
 import json
 import random
 import re
@@ -27,11 +31,19 @@ from email.message import EmailMessage
 from email.utils import formataddr, formatdate, make_msgid
 from pathlib import Path
 
-from outreach_text import render, render_followup
+from outreach_text import render, render_followup, render_followup2
 
 ROOT = Path(__file__).resolve().parents[1]
 CLEAN = ROOT / "data" / "clean"
 STATE = CLEAN / "send_state.json"
+
+
+def pick_variant(group_id: str, variants: list[str] | None = None) -> str:
+    """首封 A/B 分组：按 group_id 稳定分配，重跑不会换组。variants 只留一个即收敛到该版。"""
+    vs = [v for v in (variants or ["A", "B"]) if v in ("A", "B")] or ["A", "B"]
+    if len(vs) == 1:
+        return vs[0]
+    return vs[int(hashlib.md5(group_id.encode()).hexdigest(), 16) % len(vs)]
 
 
 def cfg() -> dict:
@@ -103,10 +115,12 @@ def build_plan(c: dict, st: dict, limit_cap: int) -> tuple[list[dict], dict]:
     rows = load_queues()
     sent = st["sent"]
     followed = st.get("followups", {})
+    followed2 = st.get("followups2", {})
     bgids, brcpts = bounced_sets()
     opt_out = set(st.get("opt_out", {}))
     today = str(date.today())
     used_bucket = st.get("buckets", {}).get(today, {})
+    variants = lim.get("ab_variants") or ["A", "B"]
 
     budget = limit_cap
     info = {"budget": budget}
@@ -139,7 +153,28 @@ def build_plan(c: dict, st: dict, limit_cap: int) -> tuple[list[dict], dict]:
         fu_cands.append((s["at"], gid, row))
     fu_cands.sort()
 
-    # ---- 3) risky ----
+    # ---- 3) followup2 ----（followup 1 之后 ≥followup2_after_days 天的第三封，只邀约不报价）
+    after2_days = int(lim.get("followup2_after_days", 7))
+    fu2_cap_left = max(0, int(lim.get("followup2_daily_cap", 0)) - used_bucket.get("followup2", 0))
+    fu2_cands = []
+    for gid, s in followed.items():
+        if gid in followed2 or gid in bgids or gid in opt_out:
+            continue
+        if (s.get("email", "")).lower() in brcpts:
+            continue
+        try:
+            age = (datetime.now() - datetime.fromisoformat(s["at"])).days
+        except Exception:
+            continue
+        if age < after2_days:
+            continue
+        row = rows.get(gid)
+        if not row:
+            continue
+        fu2_cands.append((s["at"], gid, row))
+    fu2_cands.sort()
+
+    # ---- 4) risky ----
     risky_cap_left = max(0, int(lim.get("risky_daily_cap", 0)) - used_bucket.get("risky", 0))
     risky = [r for r in rows.values()
              if r.get("action") == "send_risky" and r.get("email")
@@ -148,7 +183,8 @@ def build_plan(c: dict, st: dict, limit_cap: int) -> tuple[list[dict], dict]:
     risky.sort(key=lambda r: (r.get("country") != "GB", -int(r.get("icp_score") or 0), r["group_id"]))
 
     info.update({"primary_avail": len(prim), "followup_avail": len(fu_cands),
-                 "risky_avail": len(risky), "followup_cap_left": fu_cap_left,
+                 "followup2_avail": len(fu2_cands), "risky_avail": len(risky),
+                 "followup_cap_left": fu_cap_left, "followup2_cap_left": fu2_cap_left,
                  "risky_cap_left": risky_cap_left})
 
     plan: list[dict] = []
@@ -156,31 +192,42 @@ def build_plan(c: dict, st: dict, limit_cap: int) -> tuple[list[dict], dict]:
 
     def take_primary(n: int):
         for r in prim[:n]:
-            subj, body = render(r, c)
+            v = pick_variant(r["group_id"], variants)
+            subj, body = render(r, c, v)
             plan.append({"group_id": r["group_id"], "email": r["email"], "kind": "primary",
-                         "subject": subj, "body": body, "_row": r})
+                         "subject": subj, "body": body, "variant": v, "_row": r})
 
     def take_followup(n: int):
         for at, gid, r in fu_cands[:n]:
-            subj, body = render_followup(r, c)
+            subj, body = render_followup(r, c, sent[gid].get("variant", "A"))
             plan.append({"group_id": gid, "email": sent[gid]["email"], "kind": "followup",
+                         "subject": subj, "body": body, "_row": r})
+
+    def take_followup2(n: int):
+        for at, gid, r in fu2_cands[:n]:
+            subj, body = render_followup2(r, c, sent[gid].get("variant", "A"))
+            plan.append({"group_id": gid, "email": followed[gid]["email"], "kind": "followup2",
                          "subject": subj, "body": body, "_row": r})
 
     def take_risky(n: int):
         for r in risky[:n]:
-            subj, body = render(r, c)
+            v = pick_variant(r["group_id"], variants)
+            subj, body = render(r, c, v)
             plan.append({"group_id": r["group_id"], "email": r["email"], "kind": "risky",
-                         "subject": subj, "body": body, "_row": r})
+                         "subject": subj, "body": body, "variant": v, "_row": r})
 
     n = min(remain, len(prim))
     take_primary(n); remain -= n
     n = min(remain, fu_cap_left, len(fu_cands))
     take_followup(n); remain -= n
+    n = min(remain, fu2_cap_left, len(fu2_cands))
+    take_followup2(n); remain -= n
     n = min(remain, risky_cap_left, len(risky))
     take_risky(n); remain -= n
 
     info["planned"] = {"primary": sum(1 for p in plan if p["kind"] == "primary"),
                        "followup": sum(1 for p in plan if p["kind"] == "followup"),
+                       "followup2": sum(1 for p in plan if p["kind"] == "followup2"),
                        "risky": sum(1 for p in plan if p["kind"] == "risky")}
     return plan, info
 
@@ -241,8 +288,9 @@ def main() -> None:
     ok = 0
     today = str(date.today())
     st.setdefault("buckets", {})
-    st["buckets"].setdefault(today, {"primary": 0, "followup": 0, "risky": 0})
+    st["buckets"].setdefault(today, {"primary": 0, "followup": 0, "followup2": 0, "risky": 0})
     st.setdefault("followups", {})
+    st.setdefault("followups2", {})
     for i, p in enumerate(plan, 1):
         msg = EmailMessage()
         msg["Subject"] = p["subject"]
@@ -262,8 +310,11 @@ def main() -> None:
             if not args.test_to:
                 if kind == "followup":
                     st["followups"][p["group_id"]] = {"email": p["email"], "at": now, "mid": mid}
+                elif kind == "followup2":
+                    st["followups2"][p["group_id"]] = {"email": p["email"], "at": now, "mid": mid}
                 else:
-                    st["sent"][p["group_id"]] = {"email": p["email"], "at": now, "mid": mid, "kind": kind}
+                    st["sent"][p["group_id"]] = {"email": p["email"], "at": now, "mid": mid,
+                                                 "kind": kind, "variant": p.get("variant", "A")}
                 st["days"][today] = st["days"].get(today, 0) + 1
                 st["buckets"][today][kind] = st["buckets"][today].get(kind, 0) + 1
             print(f"[{i}/{len(plan)}] sent [{kind}] {p['group_id']} -> {p['email']}")

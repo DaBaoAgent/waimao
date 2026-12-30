@@ -1,0 +1,42 @@
+﻿group_id,company,country,city,website,phone,email,action,email_status,tier,round,note
+G091,Magbility Ltd,GB,Bromsgrove,http://www.magbility.co.uk,+44 1527 837076,sales@magbility.co.uk,hold,unreachable,A,round2,
+G092,Countrywide Mobility Service Ltd,GB,Worcester,https://www.countrywide-mobility.co.uk/,+44 1506 114 9190,,manual,user_unknown,A,round2,
+G095,Murrays Healthcare ltd,GB,Quinton,http://www.murrays.co.uk/,+44 1214 222 103,quinton@pharmacy.murrays.co.uk,hold,unreachable,A,round2,
+G098,Key Mobility Ltd,GB,Nottingham,http://www.osteopoise.com/,+44 1949 831 444,sales@bin-to.co.uk,hold,unreachable,A,round2,
+G099,Style Mobility Ltd,GB,Yarmouth,https://www.stylemobility.co.uk/,01493 333424,info@stylemobility.co.uk,hold,unreachable,A,round2,
+G100,Broadland Mobility,GB,Yarmouth,http://www.broadlandmobility.co.uk/,+44 1405 761 286,jan@bodysmobility.com,hold,unreachable,A,round2,
+G101,Care & Mobility Ltd Wolverhampton,GB,Willenhall,http://www.theunlimitedcompany.co.uk/care-and-mobility,+44 1922 400 344,anne@caremob.co.uk,hold,unreachable,A,round2,
+G102,Capitol Mobility Services Ltd Bilston,GB,Bilston,http://www.capitolmobility.co.uk/,+44 1902 409 929,,manual,user_unknown,A,round2,
+G103,Care Matters Mobility Ltd Newark,GB,Newark,https://www.caremattersmobilitynewark.co.uk/,+44 1636 673 393,claire@caremattersnewark.co.uk,hold,unreachable,A,round2,
+G104,Clark & Partners Limited Derby,GB,Derby,http://clarkshop.co.uk/,+44 1159 309 400,tsalmon@clarkandpartners.co.uk,hold,unreachable,A,round2,
+G106,KMA Mobility Ltd,GB,Ilkeston,http://www.kmamobilitystairlifts.co.uk/,+44 1159 443 838,karensma@btconnect.com,hold,unreachable,A,round2,
+G108,Springhill Mobility,GB,Wolverhampton,http://www.springhillmobility.co.uk/,+44 1902 546 549,,manual,user_unknown,A,round2,
+G111,Specialised Orthotic Ltd,GB,Staffordshire,http://www.specialisedorthoticservices.co.uk/,+44 1283 520 400,sroe@specialorthotic.com,hold,unreachable,A,round2,
+G230,Bluesky Mobility,GB,Glasgow,www.blueskymobility.co.uk,0141 634 6270,sales@blueskymobility.co.uk,hold,unreachable,A,round3,round3 新源：permobil_uk_dealerlocator（unreachable）
+G234,Contour 886,GB,Watford,http://www.contour886.co.uk/home.php,0333 800 0886,info@contour886.co.uk,hold,deferred,A,round3,round3 新源：permobil_uk_dealerlocator（deferred）
+G226,Advance Mobility,GB,,www.advance-mobility.co.uk,07815 832668,hello@advance-mobility.co.uk,hold,unreachable,A,round3,round3 新源：permobil_uk_dealerlocator（unreachable）
+G228,Altonaids Mobility,GB,,http://www.altonaids.co.uk/,0191 491 5840,sales@altonaids.co.uk,hold,unreachable,A,round3,round3 新源：permobil_uk_dealerlocator（unreachable）
+G107,Mike's Mobility,GB,Nottingham,https://www.mikesmobilitynottingham.co.uk/,Phone,admin@mikesmobility.co.uk,hold,unreachable,A,round2,
+G121,Multihoek Zorgshop,NL,Oostburg,http://www.multihoekzorgshop.nl,0117 - 30 84 97,,manual,no_email,A,round2,
+G122,Vegro Thuiszorgwinkel,NL,Amsterdam;Emmen,,0800-2887766,,manual,user_unknown,B,round2,
+G124,Kersten Almelo,NL,Almelo,http://www.kerstenhulpmiddelen.nl,088 - 500 59 50,wmovestigingalmelo@kerstenhulpmiddelen.nl,hold,unreachable,A,round2,
+G128,Rolstoel Service Nijmegen (RSN),NL,Wijchen,http://www.rolstoelservice.nl,024 - 356 32 32,info@rolstoelservice.nl,hold,unreachable,A,round2,
+G129,Scootmobiel Plezier,NL,Giessenburg,http://www.scootmobielplezier.nl,0184 - 65 49 27,info@scootmobielplezier.nl,hold,unreachable,A,round2,
+G131,GOEDmobiel,NL,Ede,http://www.goedmobiel.nl,0318 - 69 04 71,info@goedmobiel.nl,hold,unreachable,A,round2,
+G132,Scootmobiel Polanen,NL,Zoetermeer,http://www.scootmobielpolanen.nl,079 - 737 02 45,info@scootmobielpolanen.nl,hold,deferred,A,round2,
+G137,MediReva Revalidatie,NL,Maastricht,http://www.medireva.nl,043 - 604 92 22,,manual,user_unknown,A,round2,
+G141,De-Zorgwinkel,NL,Epe,http://www.de-zorgwinkel.nl,0578 - 84 64 31,info@de-zorgwinkel.nl,hold,unreachable,A,round2,
+G145,MediPlus,NL,Breda,http://www.mediplus.nl,076 - 711 51 00,info@medi-plus.nl,hold,deferred,A,round2,
+G165,Kymco EnJoy,NL,Hardenberg,https://kymcoenjoy.nl,0523 234575,info@kymcoenjoy.nl,hold,unreachable,A,round2,
+G167,Scogo,NL,Venlo,https://scogo.nl,088-2012222,info@scogo.nl,hold,deferred,A,round2,
+G199,Van Bindsbergen Minicars B.V.,NL,Zevenaar,http://www.brommobielzevenaar.nl,0316254186,info@brommobielzevenaar.nl,hold,unreachable,A,round3,round3 新源：kymco_nl_dealerlocator（unreachable）
+G218,Pijnappel Scoot,NL,Apeldoorn,http://www.scoot.nu,0555788005,info@scoot.nu,hold,unreachable,A,round3,round3 新源：kymco_nl_dealerlocator（unreachable）
+G220,Scootmobile4all,NL,Hem,http://www.scootmobile4all.nl,0229211740,info@scootmobile4all.nl,hold,deferred,A,round3,round3 新源：kymco_nl_dealerlocator（deferred）
+G174,Groenen Mobiliteit,NL,Berkel,https://groenenmobiliteit.nl,085 - 7735248,,manual,no_email,C,round2,
+G176,Scootmobielrijnmond,NL,Hendrik-Ido-Ambacht,https://scootmobielrijnmond.nl,078 - 68 22 307,,manual,no_email,C,round2,
+G179,De Scootmobiel Winkel,NL,Roosendaal,https://descootmobielwinkel.nl,+31 (0)165 - 82 09 83,,manual,no_email,C,round2,
+G182,Thuiszorgwinkel Nijkerk,NL,Nijkerk,https://zuiverzorg.com,033 - 76 20 700,,manual,no_email,C,round2,
+G185,Scootmobielvitaal,NL,Houten,http://scootmobielvitaal.nl,030 877 76 76,,manual,no_email,C,round2,
+G186,Scootmobiel Veth,NL,Lelystad,http://scootmobielveth.nl,0320 - 416984,,manual,no_email,C,round2,
+G188,Condor Seniorwonen+,NL,Gieten,,0592260592,info@seniorwonenplus.nl,hold,unreachable,B,round2,
+G192,Jansenmeppink,NL,Dalen,,0524551733,info@jansenmeppink.nl,hold,unreachable,B,round2,

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T18:10:03",
+ "checked_at": "2026-12-30T09:06:55",
  "sent_total": 180,
  "bounce_total": 30,
  "bounce_rate": 0.167,
@@ -11,6 +11,11 @@
  },
  "followup_sent_total": 45,
  "followup_pending": 56,
+ "followup2_sent_total": 0,
+ "followup2_pending": 0,
+ "opt_out_total": 1,
+ "replies_total": 1,
+ "replies_needs_human": 0,
  "failed_total": 0,
  "last_send_at": "2026-12-29T17:51:35"
 }

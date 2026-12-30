@@ -1101,5 +1101,19 @@
    "reply_date": "2026-12-25",
    "source": "manual"
   }
+ },
+ "auto_replies": {
+  "G014": {
+   "email": "sales@bettermobility.co.uk",
+   "at": "2026-12-25T17:53:14",
+   "subject": "Holiday Hours Re: Better Mobility — 4-wheel scooter for narrow UK pavements",
+   "mid": "<CAPg10+hJHnfKzztMjscubiVrYZCEvSOKPSz2oA4FJoWaY-MBhQ@mail.gmail.com>"
+  },
+  "G246": {
+   "email": "info@beyondmobility.co.uk",
+   "at": "2026-12-29T17:48:09",
+   "subject": "Out of Office Re: Beyond Mobility — 4-wheel scooter for narrow UK pavements",
+   "mid": "<CAKssaqDwtGjx0=EdO8E8zja3ecSOcrA=Ts2C21bcjyOTjxNLYw@mail.gmail.com>"
+  }
  }
 }

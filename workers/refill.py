@@ -101,14 +101,15 @@ def queue_summary() -> dict:
 def main() -> None:
     out = {"started": datetime.now().isoformat(timespec="seconds")}
     print("== 1) 抓新经销商 ==")
-    txt = run("collect_round3.py")
-    print(txt[-1500:])
-    try:
-        # collect_round3 把日志写到 refill_log.json；本轮输出在最后
-        j = txt[txt.rindex("{"):]
-        out["collect"] = json.loads(j)
-    except Exception:
-        out["collect"] = {"raw_tail": txt[-300:]}
+    for script in ("collect_round4.py", "collect_round3.py"):
+        txt = run(script)
+        print(txt[-1500:])
+        try:
+            # 采集脚本把日志写在最后一段 JSON
+            j = txt[txt.rindex("{"):]
+            out[script.replace(".py", "")] = json.loads(j)
+        except Exception:
+            out[script.replace(".py", "")] = {"raw_tail": txt[-300:]}
 
     print("== 2) 复检 hold 地址 ==")
     out["requeue"] = requeue_holds()

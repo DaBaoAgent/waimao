@@ -1,0 +1,43 @@
+{
+  "started": "2026-12-30 09:20:09",
+  "source": "livingmadeeasy_uk",
+  "lme_raw": 99,
+  "other_sources": {
+    "drivingmobility_uk": "403（被拦）",
+    "bhta_members_sitemap": "200，sitemap 会员 472 条，但会员页不暴露邮箱（仅 info@bhta.com）",
+    "naidex_exhibitors_2027": "200，页面 51843 字节，展商列表未发布（JS 空壳）",
+    "for_motion_nl_dealers": "200，按省表 65 家经销商，仅有名称/地址/电话，无邮箱",
+    "gelbeseiten_de": "200，德国黄页需三级下钻（行业→州→市）且入口 410，本次未采",
+    "meyra_de_dealers": "200，静态页面无经销商条目（JS 地图），德国仅名录不入队列"
+  },
+  "existing_domains": 238,
+  "after_dedupe": 84,
+  "queue_file": "C:\\Users\\Administrator\\.capy\\worktrees\\jam_01MB27EYNN8BQTZFZQHM4RTVNJ\\waimao\\data\\clean\\send_queue_round4.csv",
+  "queued_total": 81,
+  "queued_by_action": {
+    "send": 51,
+    "hold": 16,
+    "send_risky": 14
+  },
+  "skipped_unverifiable": 3,
+  "skipped_by_status": {
+    "user_unknown": 3
+  },
+  "skipped_sample": [
+    {
+      "email": "customerservices@relimobility.co.uk",
+      "company": "ReliMobility",
+      "verify_status": "user_unknown"
+    },
+    {
+      "email": "faradaywheelchairinnovations@gmail.com",
+      "company": "Faraday Wheelchair Innovations Ltd",
+      "verify_status": "user_unknown"
+    },
+    {
+      "email": "sales@davincimobility.co.uk",
+      "company": "Da Vinci Mobility",
+      "verify_status": "user_unknown"
+    }
+  ]
+}

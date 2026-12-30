@@ -44,10 +44,15 @@ def main() -> None:
     print("== 拉取退信 ==")
     print(run("read_bounces.py", "--days", "3"))
 
+    print("== 扫描回复/退订 ==")
+    print(run("reply_scan.py", "--days", "3"))
+
     st = json.loads((CLEAN / "send_state.json").read_text(encoding="utf-8"))
     sent = st.get("sent", {})
     sent_ids = set(sent)
     followed = st.get("followups", {})
+    followed2 = st.get("followups2", {})
+    opt_out = st.get("opt_out", {})
     q = merged_queue()
     pending = [r for r in q.values() if r["group_id"] not in sent_ids]
     by_action: dict[str, int] = {}
@@ -78,6 +83,26 @@ def main() -> None:
         except Exception:
             pass
 
+    # 待发 followup 2：已发过 followup 1、满 followup2_after_days 天、没退信、没退订
+    after2_days = 7
+    fu2_pending = 0
+    for gid, s in followed.items():
+        if gid in followed2 or gid in opt_out or gid in bounce_gid or s.get("email", "").lower() in bounce_rcpt:
+            continue
+        try:
+            if (datetime.now() - datetime.fromisoformat(s["at"])).days >= after2_days:
+                fu2_pending += 1
+        except Exception:
+            pass
+
+    rep = {"items": []}
+    rp = CLEAN / "replies.json"
+    if rp.exists():
+        try:
+            rep = json.loads(rp.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    r_items = [i for i in rep.get("items", []) if i.get("class") != "auto_reply"]
     status = {
         "checked_at": datetime.now().isoformat(timespec="seconds"),
         "sent_total": len(sent_ids),
@@ -87,6 +112,11 @@ def main() -> None:
         "pending_by_action": by_action,
         "followup_sent_total": len(followed),
         "followup_pending": fu_pending,
+        "followup2_sent_total": len(followed2),
+        "followup2_pending": fu2_pending,
+        "opt_out_total": len(opt_out),
+        "replies_total": len(r_items),
+        "replies_needs_human": sum(1 for i in r_items if i.get("needs_human")),
         "failed_total": len(st.get("failed", {})),
         "last_send_at": max((s.get("at", "") for s in sent.values()), default=""),
     }
